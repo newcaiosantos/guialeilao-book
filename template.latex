@@ -1,0 +1,69 @@
+\documentclass[12pt]{book}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[brazil]{babel}  % Configuração para o português do Brasil
+\usepackage{enumitem}  % Pacote para listas (resolve o erro do \tightlist)
+
+% Definindo margens e layout para o Kindle
+\geometry{top=1.0in, bottom=1.0in, left=1.0in, right=1.0in}
+
+% Configuração do estilo de cabeçalhos
+\titleformat{\chapter}[block]{\normalfont\huge\bfseries}{\thechapter}{1em}{}
+\titleformat{\section}[block]{\normalfont\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}[runin]{\normalfont\normalsize\bfseries}{\thesubsection}{1em}{}
+
+% Configuração do espaçamento
+\setlength{\parskip}{1em} % espaçamento entre parágrafos
+\setlength{\parindent}{0pt} % sem indentação de parágrafos
+
+% Cabeçalho e rodapé
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\leftmark}
+\fancyhead[R]{\thepage}
+
+% Ajuste de fontes (ideal para dispositivos Kindle)
+\renewcommand{\rmdefault}{ptm} % Usando uma fonte serifada otimizada
+\renewcommand{\sfdefault}{phv} % Fonte sem serifa (Helvetica)
+
+% Definindo a função \tightlist, caso ela não exista (necessária para Pandoc)
+\newcommand{\tightlist}{%
+    \setlength{\itemsep}{0pt} \setlength{\parskip}{0pt} \setlength{\parsep}{0pt}}
+
+% Títulos e conteúdo
+\title{Segredos dos Leilões de Imóveis}
+\author{Caio Santos}
+
+\begin{document}
+
+% Capa
+\begin{titlepage}
+    \centering
+    \vspace*{1in}
+    \Huge \textbf{Segredos dos Leilões de Imóveis} \\
+    \vfill
+    \Large Caio Santos \\
+    \vspace{0.5in}
+    % Remover \today para não exibir a data
+\end{titlepage}
+
+% Página de direitos autorais
+\newpage
+\thispagestyle{empty}
+\begin{center}
+    \textit{Este é um livro digital protegido por direitos autorais.}
+\end{center}
+
+% Índice
+\tableofcontents
+\newpage
+
+% Corpo do conteúdo gerado com Pandoc
+$body$
+
+\end{document}
