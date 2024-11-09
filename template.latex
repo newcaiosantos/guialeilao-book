@@ -1,4 +1,4 @@
-\documentclass[12pt]{book}
+\documentclass[12pt,oneside]{book} % Change to oneside for a cleaner layout for e-books
 \usepackage[utf8]{inputenc}
 \usepackage{graphicx}
 \usepackage{hyperref}
@@ -7,66 +7,97 @@
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage[brazil]{babel}  % Configuração para o português do Brasil
-\usepackage{enumitem}  % Pacote para listas (resolve o erro do \tightlist)
+\usepackage{enumitem}  % Pacote para listas
+\usepackage{amsmath}  % Para matemática, se necessário
+\usepackage{amsfonts}  % Para fontes matemáticas, caso necessário
+\usepackage{mathrsfs}  % Para fontes matemáticas
+\usepackage{tikz}  % Para gráficos vetoriais, se necessário
+\usepackage{lineno}  % Caso deseje adicionar numeração de linhas
+\usepackage{cleveref}  % Para referências inteligentes
 
-% Definindo margens e layout para o Kindle
-\geometry{top=1.0in, bottom=1.0in, left=1.0in, right=1.0in}
+% Definindo margens e layout para o Kindle, dispositivos e impressão
+\geometry{top=1.0in, bottom=1.0in, left=1.0in, right=1.0in, includeheadfoot}
 
-% Remover a numeração dos capítulos e seções
-\titleformat{\chapter}[block]{\normalfont\huge\bfseries}{}{0em}{}  % Remove numeração do capítulo
-\titleformat{\section}[block]{\normalfont\Large\bfseries}{}{0em}{}  % Remove numeração das seções
-\titleformat{\subsection}[runin]{\normalfont\normalsize\bfseries}{}{0em}{}  % Remove numeração das subseções
+% Títulos e formatação
+\titleformat{\chapter}[display]
+    {\normalfont\huge\bfseries}{\chaptername\ \thechapter}{20pt}{\Huge}
+\titleformat{\section}[block]{\normalfont\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}[runin]{\normalfont\normalsize\bfseries}{\thesubsection}{1em}{}
 
-% Configuração do espaçamento
-\setlength{\parskip}{1em} % espaçamento entre parágrafos
-\setlength{\parindent}{0pt} % sem indentação de parágrafos
+% Espaçamento e indentação
+\setlength{\parskip}{1em}  % espaçamento entre parágrafos
+\setlength{\parindent}{0pt}  % sem indentação de parágrafos
 
-% Cabeçalho e rodapé
+% Cabeçalho e rodapé (para páginas ímpares e pares)
 \pagestyle{fancy}
-\fancyhf{}  % Limpar tudo no cabeçalho e rodapé
+\fancyhf{}  % Limpa tudo no cabeçalho e rodapé
 \fancyhead[L]{\leftmark}  % Cabeçalho à esquerda com o nome do capítulo
-\fancyhead[R]{\thepage}   % Cabeçalho à direita com o número da página
+\fancyhead[R]{\thepage}  % Cabeçalho à direita com o número da página
+\fancyfoot[C]{\thepage}  % Número da página no rodapé centralizado
 
-% Ajuste de fontes (ideal para dispositivos Kindle)
-\renewcommand{\rmdefault}{ptm} % Usando uma fonte serifada otimizada
-\renewcommand{\sfdefault}{phv} % Fonte sem serifa (Helvetica)
+% Ajuste de fontes
+\renewcommand{\rmdefault}{ptm}  % Usando uma fonte serifada otimizada (Times New Roman)
+\renewcommand{\sfdefault}{phv}  % Fonte sem serifa (Helvetica)
+\renewcommand{\ttdefault}{lmtt}  % Fonte de monoespaço otimizada
 
-% Definindo a função \tightlist, caso ela não exista (necessária para Pandoc)
+% Definindo a função \tightlist para listas sem espaçamento extra
 \newcommand{\tightlist}{%
-    \setlength{\itemsep}{0pt} \setlength{\parskip}{0pt} \setlength{\parsep}{0pt}}
+  \setlength{\itemsep}{0pt} \setlength{\parskip}{0pt} \setlength{\parsep}{0pt}}
 
-% Títulos e conteúdo
+% Definindo a capa e introdução
 \title{Segredos dos Leilões de Imóveis}
 \author{Caio Santos}
+\date{}  % Remover a data
 
 \begin{document}
 
-% Capa
+% Capa - Somente Título com Copyright Centralizado
 \begin{titlepage}
     \centering
-    \vspace*{1in}
-    \Huge \textbf{Segredos dos Leilões de Imóveis} \\
+    \vspace*{2in}  % Ajuste da posição do título
+    
+    % Título
+    \Huge \textbf{Leilões de Imóveis: A Arte de Comprar Abaixo do Valor de Mercado} \\
+    
     \vfill
-    \Large Caio Santos \\
-    \vspace{0.5in}
-    % Remover \today para não exibir a data
+    % Copyright centralizado
+    \centering
+    \large \textcolor{black}{\textit{Copyright \textcopyright \, Caio Santos. Todos os direitos reservados.}} \\
 \end{titlepage}
 
+
+
 % Página de direitos autorais
-\newpage
+\newpage  % Ensure this is properly typed
 \thispagestyle{empty}
 \begin{center}
-    \textit{Este é um livro digital protegido por direitos autorais.}
+    \textit{Este é um livro digital protegido por direitos autorais.} \\
+    Todos os direitos reservados. \\
+    Nenhuma parte deste livro pode ser reproduzida sem a permissão prévia do autor.
 \end{center}
 
 % Índice
-\pagestyle{fancy}  % Usar o estilo de página fancy
-\fancyhead[L]{}  % Limpar o cabeçalho do índice
+\newpage  % Ensure this is properly typed
 \tableofcontents
-\newpage
+\newpage  % Ensure this is properly typed
 
-% Corpo do conteúdo gerado com Pandoc
-% O conteúdo do Markdown será inserido aqui quando convertido pelo Pandoc
+% Introdução - Melhorar a apresentação do conteúdo
+\chapter*{Introdução}
+\addcontentsline{toc}{chapter}{Introdução}  % Para adicionar ao índice
+Já imaginou adquirir um imóvel com um desconto tão expressivo que parece inacreditável? E se eu te dissesse que isso não é um sonho distante, mas uma oportunidade real e ao seu alcance, por meio dos leilões de imóveis?
+
+Olá, sou Caio Santos, e desde 2014 estou imerso no universo dos investimentos, com uma trajetória consolidada de sucesso no mercado financeiro. Durante mais de uma década, busquei as melhores formas de multiplicar meu patrimônio e foi quando descobri o poder dos leilões de imóveis que minha visão sobre o mercado imobiliário e as oportunidades de investimento foi completamente transformada.
+
+Eu não estou aqui apenas para compartilhar teorias, mas para revelar a você um caminho real e seguro. Os leilões de imóveis são uma porta de entrada para quem quer investir com inteligência e aproveitar descontos que podem chegar a 50\% ou mais do valor de mercado. O melhor de tudo? Poucos sabem dessa oportunidade.
+
+O mercado de leilões no Brasil movimenta bilhões todos os anos, e cada imóvel arrematado representa uma oportunidade única de lucrar de forma inteligente. Muitos investidores ainda ignoram esse nicho, mas acredite, a chance de você entrar nesse jogo e se tornar um especialista não é apenas real, como é também um dos caminhos mais seguros para alcançar grandes resultados no mundo dos investimentos.
+
+Neste livro, vou te guiar por cada passo dessa jornada, desmistificando o processo de arrematação de imóveis e compartilhando as estratégias que uso para garantir negócios vantajosos. Se você quer ter sucesso neste mercado, este é o lugar onde sua jornada começa.
+
+Vamos juntos descobrir o verdadeiro potencial de investir em imóveis leiloados, e como você pode se tornar um investidor de sucesso, com segurança e conhecimento.
+
+% Corpo do conteúdo
+% O conteúdo gerado com Pandoc será inserido aqui quando convertido
 $body$
 
 \end{document}
