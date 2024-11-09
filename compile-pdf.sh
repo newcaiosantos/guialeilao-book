@@ -4,4 +4,5 @@ pandoc \
   --metadata title="Segredos dos Leilões Imobiliários" \
   --metadata author="Caio Santos" \
   --template=template.latex \
-  --pdf-engine=xelatex
+  --pdf-engine=xelatex \
+  --lua-filter=chapter-break.lua

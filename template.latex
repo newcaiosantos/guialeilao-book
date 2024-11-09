@@ -12,10 +12,10 @@
 % Definindo margens e layout para o Kindle
 \geometry{top=1.0in, bottom=1.0in, left=1.0in, right=1.0in}
 
-% Configuração do estilo de cabeçalhos
-\titleformat{\chapter}[block]{\normalfont\huge\bfseries}{\thechapter}{1em}{}
-\titleformat{\section}[block]{\normalfont\Large\bfseries}{\thesection}{1em}{}
-\titleformat{\subsection}[runin]{\normalfont\normalsize\bfseries}{\thesubsection}{1em}{}
+% Remover a numeração dos capítulos e seções
+\titleformat{\chapter}[block]{\normalfont\huge\bfseries}{}{0em}{}  % Remove numeração do capítulo
+\titleformat{\section}[block]{\normalfont\Large\bfseries}{}{0em}{}  % Remove numeração das seções
+\titleformat{\subsection}[runin]{\normalfont\normalsize\bfseries}{}{0em}{}  % Remove numeração das subseções
 
 % Configuração do espaçamento
 \setlength{\parskip}{1em} % espaçamento entre parágrafos
@@ -23,9 +23,9 @@
 
 % Cabeçalho e rodapé
 \pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\leftmark}
-\fancyhead[R]{\thepage}
+\fancyhf{}  % Limpar tudo no cabeçalho e rodapé
+\fancyhead[L]{\leftmark}  % Cabeçalho à esquerda com o nome do capítulo
+\fancyhead[R]{\thepage}   % Cabeçalho à direita com o número da página
 
 % Ajuste de fontes (ideal para dispositivos Kindle)
 \renewcommand{\rmdefault}{ptm} % Usando uma fonte serifada otimizada
@@ -60,10 +60,13 @@
 \end{center}
 
 % Índice
+\pagestyle{fancy}  % Usar o estilo de página fancy
+\fancyhead[L]{}  % Limpar o cabeçalho do índice
 \tableofcontents
 \newpage
 
 % Corpo do conteúdo gerado com Pandoc
+% O conteúdo do Markdown será inserido aqui quando convertido pelo Pandoc
 $body$
 
 \end{document}
