@@ -1,4 +1,4 @@
-# Capítulo 15: Análise de Resultados e Aprendizados
+# Análise de Resultados e Aprendizados
 
 Quando você investe em imóveis, especialmente em leilões, o objetivo não é apenas fazer uma compra vantajosa ou ganhar dinheiro rápido. O grande segredo de quem tem sucesso neste mercado, e de quem se torna um investidor experiente, é a capacidade de aprender com cada transação e usar esses aprendizados para aprimorar continuamente suas estratégias. Ao final de cada investimento, é crucial refletir sobre os resultados — tanto os positivos quanto os negativos — e entender o que deu certo e o que pode ser melhorado. Este processo de análise constante é o que transforma um bom investidor em um excelente investidor.
 

@@ -1,4 +1,4 @@
-# Capítulo 6: Análise Minuciosa do Imóvel
+# Análise Minuciosa do Imóvel
 
 A análise detalhada de um imóvel é, sem dúvida, um dos passos mais cruciais para qualquer investidor de sucesso no mercado de leilões. Essa análise separa os investidores bem-sucedidos dos que falham. Acontece que, muitas vezes, o preço baixo de um imóvel em leilão pode esconder problemas que, se não forem identificados previamente, podem se tornar grandes dores de cabeça no futuro.
 

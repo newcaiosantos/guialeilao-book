@@ -1,4 +1,4 @@
-# Capítulo 7: Construindo Sua Lista de Prospectos
+# Construindo Sua Lista de Prospectos
 
 Após a análise detalhada dos imóveis, é hora de colocar em prática um dos passos mais estratégicos e decisivos do processo: **a construção de sua lista de prospectos**. Esse é o momento de selecionar, com precisão, os imóveis que realmente representam oportunidades de investimento. Aqui, vou te ensinar a filtrar e priorizar esses imóveis de forma crítica, para que você maximize suas chances de sucesso no leilão. 
 

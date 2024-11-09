@@ -1,4 +1,4 @@
-# Capítulo 2: A Base do Conhecimento: Educação e Pesquisa
+# A Base do Conhecimento: Educação e Pesquisa
 
 Você já deve ter ouvido aquela velha máxima: “Conhecimento é poder”. Pois bem, essa frase é uma das mais poderosas no universo dos investimentos, e especialmente no mercado imobiliário, onde decisões erradas podem custar não apenas o seu dinheiro, mas também o seu tempo e a sua paz de espírito. Em minha trajetória de investidor, aprendi que, para ter sucesso em leilões de imóveis, é imprescindível ter uma base sólida de conhecimento. O aprendizado constante é o que separa os investidores amadores dos verdadeiros mestres do mercado. Portanto, prepare-se para mergulhar fundo no universo do conhecimento que vai transformar você em um investidor de sucesso.
 

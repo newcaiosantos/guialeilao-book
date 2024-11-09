@@ -1,4 +1,4 @@
-# Capítulo 10: Após o Leilão: Concretizando a Compra
+# Após o Leilão: Concretizando a Compra
 
 Arrematar um imóvel no leilão é um momento de grande emoção. Após a vitória, o que parecia ser o ápice do seu trabalho de investidor pode, na verdade, ser apenas o começo de uma nova fase. O que acontece depois que você arremata um imóvel é tão importante quanto toda a preparação anterior. Muitos investidores novatos cometem erros nessa etapa, por desconhecimento ou por pressa em concluir a compra. Mas, como você vai aprender neste capítulo, **a chave para garantir que seu investimento seja realmente rentável e sem surpresas está na forma como você finaliza o processo de aquisição.**
 
