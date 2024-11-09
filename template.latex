@@ -1,89 +1,87 @@
-\documentclass[12pt,oneside]{book} % Change to oneside for a cleaner layout for e-books
-\usepackage[utf8]{inputenc}
-\usepackage{graphicx}
-\usepackage{hyperref}
-\usepackage{microtype}
-\usepackage{geometry}
-\usepackage{fancyhdr}
-\usepackage{titlesec}
-\usepackage[brazil]{babel}  % Configuração para o português do Brasil
-\usepackage{enumitem}  % Pacote para listas
-\usepackage{amsmath}  % Para matemática, se necessário
-\usepackage{amsfonts}  % Para fontes matemáticas, caso necessário
-\usepackage{mathrsfs}  % Para fontes matemáticas
-\usepackage{tikz}  % Para gráficos vetoriais, se necessário
-\usepackage{lineno}  % Caso deseje adicionar numeração de linhas
-\usepackage{cleveref}  % Para referências inteligentes
+\documentclass[12pt,oneside]{book} % Book document class with 12pt font size and one-sided layout (good for e-books)
+\usepackage[utf8]{inputenc} % Ensures UTF-8 encoding for the document
+\usepackage{graphicx} % For handling images and graphics
+\usepackage{hyperref} % For hyperlinks within the document
+\usepackage{microtype} % For better typography
+\usepackage{geometry} % For custom page margins and layout adjustments
+\usepackage{fancyhdr} % For customizing headers and footers
+\usepackage{titlesec} % For customizing title formats (chapters, sections, etc.)
+\usepackage[brazil]{babel} % Configures the language as Brazilian Portuguese
+\usepackage{enumitem} % For more flexible list customization
+\usepackage{amsmath} % Provides support for mathematical symbols and equations
+\usepackage{amsfonts} % For mathematical fonts
+\usepackage{mathrsfs} % For more specialized mathematical fonts
+\usepackage{tikz} % For creating graphics and illustrations
+\usepackage{lineno} % For line numbering, if desired
+\usepackage{cleveref} % For smarter cross-referencing (e.g., "Chapter 2" instead of just "2")
 
-% Definindo margens e layout para o Kindle, dispositivos e impressão
+% Customizing page layout for Kindle, e-readers, and print
 \geometry{top=1.0in, bottom=1.0in, left=1.0in, right=1.0in, includeheadfoot}
 
-% Títulos e formatação
+% Customizing title formats for chapters, sections, and subsections
 \titleformat{\chapter}[display]
     {\normalfont\huge\bfseries}{\chaptername\ \thechapter}{20pt}{\Huge}
 \titleformat{\section}[block]{\normalfont\Large\bfseries}{\thesection}{1em}{}
 \titleformat{\subsection}[runin]{\normalfont\normalsize\bfseries}{\thesubsection}{1em}{}
 
-% Espaçamento e indentação
-\setlength{\parskip}{1em}  % espaçamento entre parágrafos
-\setlength{\parindent}{0pt}  % sem indentação de parágrafos
+% Adjusting paragraph spacing and indentation
+\setlength{\parskip}{1em}  % Adds extra space between paragraphs
+\setlength{\parindent}{0pt}  % Removes paragraph indentation
 
-% Cabeçalho e rodapé (para páginas ímpares e pares)
-\pagestyle{fancy}
-\fancyhf{}  % Limpa tudo no cabeçalho e rodapé
-\fancyhead[L]{\leftmark}  % Cabeçalho à esquerda com o nome do capítulo
-\fancyhead[R]{\thepage}  % Cabeçalho à direita com o número da página
-\fancyfoot[C]{\thepage}  % Número da página no rodapé centralizado
+% Customizing header and footer for odd/even pages
+\pagestyle{fancy} 
+\fancyhf{}  % Clears default header and footer
+\fancyhead[L]{\leftmark}  % Left header shows chapter title
+\fancyhead[R]{\thepage}  % Right header shows page number
+\fancyfoot[C]{\thepage}  % Page number at the center of the footer
 
-% Ajuste de fontes
-\renewcommand{\rmdefault}{ptm}  % Usando uma fonte serifada otimizada (Times New Roman)
-\renewcommand{\sfdefault}{phv}  % Fonte sem serifa (Helvetica)
-\renewcommand{\ttdefault}{lmtt}  % Fonte de monoespaço otimizada
+% Customizing fonts
+\renewcommand{\rmdefault}{ptm}  % Serif font (Times New Roman)
+\renewcommand{\sfdefault}{phv}  % Sans-serif font (Helvetica)
+\renewcommand{\ttdefault}{lmtt}  % Monospaced font (Latin Modern)
 
-% Definindo a função \tightlist para listas sem espaçamento extra
+% Customizing list behavior (for lists without extra space between items)
 \newcommand{\tightlist}{%
   \setlength{\itemsep}{0pt} \setlength{\parskip}{0pt} \setlength{\parsep}{0pt}}
 
-% Definindo a capa e introdução
-\title{Segredos dos Leilões de Imóveis}
-\author{Caio Santos}
-\date{}  % Remover a data
+% Setting title, author, and date for the book
+\title{Segredos dos Leilões de Imóveis} % Title of the book
+\author{Caio Santos}  % Author name
+\date{}  % No date to be printed
 
 \begin{document}
 
-% Capa - Somente Título com Copyright Centralizado
+% Title page - only title with copyright centered
 \begin{titlepage}
     \centering
-    \vspace*{2in}  % Ajuste da posição do título
+    \vspace*{2in}  % Adjusts the vertical space to place the title at the correct position
     
-    % Título
+    % Title
     \Huge \textbf{Leilões de Imóveis: A Arte de Comprar Abaixo do Valor de Mercado} \\
     
     \vfill
-    % Copyright centralizado
+    % Copyright notice, centered at the bottom of the page
     \centering
     \large \textcolor{black}{\textit{Copyright \textcopyright \, Caio Santos. Todos os direitos reservados.}} \\
 \end{titlepage}
 
-
-
-% Página de direitos autorais
-\newpage  % Ensure this is properly typed
-\thispagestyle{empty}
+% Copyright page
+\newpage  % Ensures a page break
+\thispagestyle{empty}  % Removes headers and footers from this page
 \begin{center}
     \textit{Este é um livro digital protegido por direitos autorais.} \\
     Todos os direitos reservados. \\
     Nenhuma parte deste livro pode ser reproduzida sem a permissão prévia do autor.
 \end{center}
 
-% Índice
-\newpage  % Ensure this is properly typed
-\tableofcontents
-\newpage  % Ensure this is properly typed
+% Table of Contents
+\newpage  % Ensures a page break
+\tableofcontents  % Automatically generates the table of contents
+\newpage  % Ensures a page break
 
-% Introdução - Melhorar a apresentação do conteúdo
-\chapter*{Introdução}
-\addcontentsline{toc}{chapter}{Introdução}  % Para adicionar ao índice
+% Introduction - enhancing the presentation of the content
+\chapter*{Introdução}  % Creates an unnumbered chapter for the introduction
+\addcontentsline{toc}{chapter}{Introdução}  % Adds the introduction to the table of contents
 Já imaginou adquirir um imóvel com um desconto tão expressivo que parece inacreditável? E se eu te dissesse que isso não é um sonho distante, mas uma oportunidade real e ao seu alcance, por meio dos leilões de imóveis?
 
 Olá, sou Caio Santos, e desde 2014 estou imerso no universo dos investimentos, com uma trajetória consolidada de sucesso no mercado financeiro. Durante mais de uma década, busquei as melhores formas de multiplicar meu patrimônio e foi quando descobri o poder dos leilões de imóveis que minha visão sobre o mercado imobiliário e as oportunidades de investimento foi completamente transformada.
@@ -96,8 +94,8 @@ Neste livro, vou te guiar por cada passo dessa jornada, desmistificando o proces
 
 Vamos juntos descobrir o verdadeiro potencial de investir em imóveis leiloados, e como você pode se tornar um investidor de sucesso, com segurança e conhecimento.
 
-% Corpo do conteúdo
-% O conteúdo gerado com Pandoc será inserido aqui quando convertido
+% Main content of the book (generated by Pandoc or added manually later)
+% The content generated with Pandoc will be inserted here when converted
 $body$
 
 \end{document}
