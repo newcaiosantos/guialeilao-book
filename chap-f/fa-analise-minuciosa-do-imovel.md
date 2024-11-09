@@ -4,7 +4,7 @@ A análise detalhada de um imóvel é, sem dúvida, um dos passos mais cruciais 
 
 Neste capítulo, vou te ensinar como fazer uma **análise minuciosa do imóvel**, abordando aspectos fundamentais como a interpretação dos editais, a verificação da matrícula do imóvel, a pesquisa de dívidas e processos judiciais, a avaliação das condições físicas do imóvel e, claro, a importância de uma visita presencial. O objetivo aqui é te fornecer as ferramentas necessárias para garantir que você não apenas encontre boas oportunidades, mas que também faça negócios inteligentes e seguros.
 
-## Entendendo o Edital do Leilão
+## Entendendo o Edital do Leilão:
 
 O primeiro passo para qualquer análise detalhada do imóvel começa com o **edital do leilão**. O edital é o documento oficial que contém todas as informações essenciais sobre o imóvel em questão. Ele é como o “passaporte” do imóvel para o leilão, reunindo detalhes cruciais como o histórico do bem, as condições de venda e as regras do processo.
 
@@ -24,7 +24,7 @@ Suponha que você tenha encontrado um imóvel interessante em um leilão. O edit
 
 Em um cenário como esse, você deve refletir sobre os custos e riscos envolvidos. O valor de avaliação está atraente, mas os custos de desocupação e as pendências podem gerar um gasto inesperado. Aqui, a leitura cuidadosa do edital vai te ajudar a evitar surpresas e te preparar para o que está por vir.
 
-## A Matrícula do Imóvel: O Documento Fundamental
+## A Matrícula do Imóvel: O Documento Fundamental:
 
 Após entender as informações do edital, o próximo passo é **verificar a matrícula do imóvel**. A matrícula é o documento oficial que contém o histórico completo do imóvel, desde sua origem até suas últimas modificações. Ela é registrada no Cartório de Registro de Imóveis e deve ser consultada antes de qualquer compra. Você pode solicitar a matrícula do imóvel no cartório onde ele está registrado, e a maioria dos cartórios já disponibiliza esse serviço online.
 
@@ -42,7 +42,7 @@ Você encontra um imóvel que te interessa em um leilão, e a matrícula indica 
 
 Nesse caso, a matrícula te deu informações preciosas. Com isso, você pode decidir se está disposto a lidar com a dívida existente ou se prefere buscar outro imóvel sem pendências.
 
-## Pesquisando Dívidas e Processos Judiciais
+## Pesquisando Dívidas e Processos Judiciais:
 
 Além de consultar a matrícula do imóvel, é importante realizar uma **pesquisa sobre dívidas e processos judiciais** que possam afetar o imóvel. A primeira coisa que você deve fazer é consultar o **site do Tribunal de Justiça** do estado onde o imóvel está localizado, além de verificar no **cartório de registro de imóveis** se há alguma pendência.
 
@@ -56,7 +56,7 @@ Além de consultar a matrícula do imóvel, é importante realizar uma **pesquis
 
 Imagine que você está interessado em um imóvel em leilão. Ao verificar o site do tribunal e o cartório de registro de imóveis, você descobre que o imóvel tem uma dívida considerável de IPTU, que não foi quitada pelo proprietário anterior. Embora as dívidas de IPTU possam ser resolvidas após a compra, é importante considerar que elas podem impactar diretamente no seu fluxo de caixa, pois você será responsável por quitá-las assim que o imóvel for transferido para o seu nome.
 
-## A Importância da Visita Presencial
+## A Importância da Visita Presencial:
 
 Agora, chegamos a um ponto crucial: **a visita presencial ao imóvel**. Mesmo que você tenha todas as informações necessárias nos documentos, como o edital e a matrícula, a visita presencial é fundamental. Isso porque as fotos e descrições fornecidas nos editais nem sempre refletem com precisão o estado real do imóvel.
 
@@ -72,7 +72,7 @@ Agora, chegamos a um ponto crucial: **a visita presencial ao imóvel**. Mesmo qu
 
 Você está interessado em uma casa que parece ter uma boa localização e um preço interessante. No entanto, ao visitar o imóvel, você percebe que a casa tem problemas de infiltração nas paredes e que o teto está comprometido, o que exigirá uma reforma mais cara do que você esperava. Sem a visita, esses problemas poderiam ter passado despercebidos, e o imóvel teria se tornado um verdadeiro pesadelo para você.
 
-## Conclusão
+## Conclusão:
 
 A **análise minuciosa do imóvel** é um processo essencial para garantir que você faça um bom negócio no leilão de imóveis. Desde a leitura cuidadosa do edital, a verificação da matrícula, a pesquisa sobre dívidas e processos judiciais, até a visita presencial ao imóvel, cada etapa do processo tem um papel fundamental na sua tomada de decisão.
 

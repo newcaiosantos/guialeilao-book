@@ -4,7 +4,7 @@ Chegou o momento que você estava esperando. O leilão, o ápice de todo o seu t
 
 A preparação adequada é a chave para o sucesso em leilões de imóveis. Não se trata apenas de estar pronto para dar lances, mas de estar **estrategicamente posicionado** para tirar proveito de cada aspecto do evento. Um bom planejamento no início do processo pode significar a diferença entre ganhar um imóvel abaixo do valor de mercado ou sair de mãos vazias.
 
-## Passo 1: Cadastro no Site do Leiloeiro
+## Passo 1: Cadastro no Site do Leiloeiro:
 
 Antes de tudo, você precisa estar habilitado para participar do leilão. Isso significa que o **primeiro passo** da sua preparação será se cadastrar no site do leiloeiro responsável pelo evento. Embora o processo de cadastro varie dependendo da plataforma ou do leiloeiro, em geral ele segue um padrão simples.
 
@@ -29,7 +29,7 @@ Maria, uma investidora iniciante, se cadastrou no site do leilão apenas 30 minu
 
 João, por outro lado, fez seu cadastro no site do leilão dias antes do evento. Ele foi capaz de revisar todos os documentos exigidos, submeter tudo corretamente e garantir sua habilitação. Quando o leilão começou, João estava pronto para agir, o que lhe permitiu aproveitar uma ótima oportunidade e arrematar um imóvel abaixo do valor de mercado.
 
-## Passo 2: Habilitação para o Leilão
+## Passo 2: Habilitação para o Leilão:
 
 Após o cadastro, a maioria dos leilões exige uma habilitação específica para que você possa dar lances. Essa habilitação é um processo de confirmação de que você está legalmente apto a participar, e pode envolver o depósito de uma **caução** ou a assinatura de termos e condições. 
 
@@ -47,7 +47,7 @@ Em um leilão de imóveis, o leiloeiro pode exigir que você deposite 5% do valo
 
 Assim como no cadastro, o pagamento da caução deve ser feito com antecedência. Não deixe para resolver isso na última hora, ou você pode acabar sendo impedido de dar lances. Tenha o dinheiro da caução separado e pronto para ser transferido no momento em que for solicitado.
 
-## Passo 3: Definição da Estratégia de Lances
+## Passo 3: Definição da Estratégia de Lances:
 
 Agora que você já se cadastrou e habilitou sua participação no leilão, é hora de começar a pensar na sua **estratégia de lances**. Isso é crucial, pois a forma como você se posiciona durante o leilão pode determinar se você vai sair com um bom negócio ou pagar mais do que deveria.
 
@@ -69,7 +69,7 @@ João definiu um limite claro para o lance e fez sua pesquisa. Quando o leilão 
 
 Maria, ao contrário, ficou muito empolgada com a disputa e acabou subindo seus lances de forma impulsiva, ultrapassando seu limite. No final, ela arrematou um imóvel por um valor muito mais alto do que o estipulado, o que comprometeu a rentabilidade do investimento. Ela aprendeu da maneira difícil que, em leilões, **controle emocional** é tudo.
 
-## Passo 4: Dicas Práticas para Estar Preparado
+## Passo 4: Dicas Práticas para Estar Preparado:
 
 Aqui estão algumas dicas práticas que vão te ajudar a estar **100% preparado** no dia do leilão:
 
@@ -79,6 +79,6 @@ Aqui estão algumas dicas práticas que vão te ajudar a estar **100% preparado*
 4. **Mantenha a calma**: Não deixe a adrenalina tomar conta. **Seja estratégico** e siga os limites que você estabeleceu para seu lance.
 5. **Esteja pronto para agir rapidamente**: Em leilões rápidos, as oportunidades surgem de forma inesperada. Esteja atento para dar seu lance no momento exato.
 
-## Conclusão
+## Conclusão:
 
 A preparação para o leilão é um processo crítico e detalhado. Com o cadastro realizado, a habilitação feita e a estratégia de lances bem definida, você estará **pronto para aproveitar as oportunidades** que surgirem e aumentar suas chances de sucesso. Lembre-se sempre: **planejamento é a chave** para conquistar um bom negócio em leilões de imóveis.

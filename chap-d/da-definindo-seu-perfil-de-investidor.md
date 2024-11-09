@@ -6,7 +6,7 @@ Este capítulo é dedicado a ajudá-lo a descobrir qual é o seu perfil de inves
 
 A primeira coisa que você precisa entender é que não existe um “modelo ideal” de investidor. O que existe são diferentes perfis, que variam desde aqueles mais conservadores, que buscam segurança e estabilidade, até os mais arrojados, que estão dispostos a correr riscos maiores em troca de retornos mais elevados. O segredo do sucesso no mercado de leilões de imóveis está em se conhecer bem e saber ajustar suas escolhas a esse perfil único.
 
-## O Que é o Perfil do Investidor?
+## O Que é o Perfil do Investidor?:
 
 O **perfil do investidor** é a forma como você, como pessoa, lida com o dinheiro e os riscos associados aos investimentos. Ele é uma combinação de diversos fatores, como seus objetivos financeiros, o tempo disponível para alcançar esses objetivos e sua disposição para lidar com a volatilidade e as incertezas do mercado.
 
@@ -26,7 +26,7 @@ Agora, vamos conhecer a Maria. Ao contrário do João, a Maria é uma investidor
 
 Maria, então, poderia se interessar por imóveis em leilões que precisem de reformas significativas. Ela sabe que vai gastar mais dinheiro para renovar a propriedade, mas está disposta a assumir esse risco porque acredita que, com o tempo, o imóvel se valorizará consideravelmente. Ela também pode se interessar por imóveis em áreas mais instáveis ou menos populares, porque sabe que, se o mercado mudar, esses imóveis podem se valorizar muito mais rapidamente. A Maria tem uma maior tolerância ao risco e está buscando um ganho mais agressivo, mesmo que isso signifique lidar com alguns contratempos ao longo do caminho.
 
-## Como Identificar o Seu Perfil de Investidor?
+## Como Identificar o Seu Perfil de Investidor?:
 
 Agora que vimos dois exemplos, é hora de refletir sobre qual perfil mais se alinha com o seu comportamento. Para isso, vamos analisar alguns pontos chave que podem te ajudar a descobrir qual é o seu perfil de investidor. Responda com sinceridade as perguntas abaixo:
 
@@ -46,7 +46,7 @@ Agora que vimos dois exemplos, é hora de refletir sobre qual perfil mais se ali
    - Quanto você está disposto a perder sem que isso te cause grande desconforto? Se a ideia de perder parte do capital investido te causa muito desconforto, seu perfil é mais conservador.
    - Já se você tem uma boa tolerância e consegue absorver perdas eventuais, provavelmente é mais tolerante ao risco e pode ser mais agressivo em seus investimentos.
 
-## Como Escolher o Tipo de Imóvel e Localização Adequados ao Seu Perfil
+## Como Escolher o Tipo de Imóvel e Localização Adequados ao Seu Perfil:
 
 Depois de identificar o seu perfil de investidor, o próximo passo é escolher o tipo de imóvel e a localização que mais se adequam ao seu comportamento. Isso faz toda a diferença na sua estratégia de investimento, pois imóveis diferentes em locais diferentes apresentam diferentes níveis de risco e retorno.
 
@@ -74,7 +74,7 @@ Se você se identifica mais com o perfil arrojado, então você está disposto a
 
 Para um investidor arrojado, um bom negócio de leilão seria um imóvel em uma área em ascensão, que necessite de reformas profundas, mas que tem grande potencial de valorização no futuro. Por exemplo, um apartamento em um bairro que está sendo revitalizado, mas ainda tem preços acessíveis, pode ser uma excelente escolha para quem está disposto a investir mais dinheiro em reformas e aguardar a valorização da área.
 
-## Construindo Sua Estratégia de Investimentos
+## Construindo Sua Estratégia de Investimentos:
 
 Agora que você já sabe qual é o seu perfil de investidor e como escolher imóveis e locais de acordo com esse perfil, é hora de pensar na **estratégia** que você vai adotar. A estratégia vai depender diretamente do seu comportamento em relação ao risco, seus objetivos financeiros e a forma como você deseja atuar no mercado.
 
