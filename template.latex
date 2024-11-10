@@ -44,6 +44,17 @@
 \newcommand{\tightlist}{%
   \setlength{\itemsep}{0pt} \setlength{\parskip}{0pt} \setlength{\parsep}{0pt}}
 
+% Hyperlink color and behavior configuration
+\hypersetup{
+    colorlinks=true,  % Links will be colored
+    linkcolor=blue,   % Color of internal links (e.g., section links)
+    citecolor=blue,   % Color of citation links
+    urlcolor=blue,    % Color of external links
+    linkbordercolor={1 1 1},  % Set to white to remove box around links
+    pdfborder={0 0 0},  % Removes the border around links in the PDF
+    pdfpagemode=UseOutlines  % Ensure that bookmarks are enabled in the PDF
+}
+
 % Setting title, author, and date for the book
 \title{Segredos dos Leilões de Imóveis} % Title of the book
 \author{Caio Santos}  % Author name
