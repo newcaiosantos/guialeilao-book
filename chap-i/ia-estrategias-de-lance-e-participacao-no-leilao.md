@@ -1,4 +1,4 @@
-# Estratégias de Lance e Participação no Leilão
+# Estratégias de Lance
 
 Você fez sua pesquisa, analisou os imóveis, definiu seu perfil de investidor e está preparado para a grande oportunidade. O leilão chegou, e agora é hora de colocar sua estratégia em prática. Mas aqui está a grande questão: como você vai reagir no momento da disputa? Como você pode controlar a emoção do momento e garantir que sua decisão de arrematar um imóvel seja racional e estratégica?
 
