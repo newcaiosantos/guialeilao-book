@@ -1,10 +1,10 @@
 # Preparação para o Leilão
 
-Chegou o momento que você estava esperando. O leilão, o ápice de todo o seu trabalho de pesquisa e análise, está prestes a acontecer. Tudo o que você fez até agora - a construção da sua lista de prospectos, a avaliação dos imóveis e a análise dos riscos - agora se transforma em ação. Neste capítulo, vou te guiar nos passos necessários para garantir que você esteja **totalmente preparado** para o leilão, pronto para fazer ofertas inteligentes e aproveitar todas as oportunidades que surgirem. 
+Chegou o momento que você estava esperando. O leilão, o ápice de todo o seu trabalho de pesquisa e análise, está prestes a acontecer. Tudo o que você fez até agora se transformará em ação. Neste capítulo, vou te guiar nos passos necessários para garantir que você esteja **totalmente preparado** para o leilão, pronto para fazer ofertas inteligentes e aproveitar todas as oportunidades que surgirem. 
 
-A preparação adequada é a chave para o sucesso em leilões de imóveis. Não se trata apenas de estar pronto para dar lances, mas de estar **estrategicamente posicionado** para tirar proveito de cada aspecto do evento. Um bom planejamento no início do processo pode significar a diferença entre ganhar um imóvel abaixo do valor de mercado ou sair de mãos vazias.
+A preparação adequada é a chave para o sucesso em leilões de imóveis. Não se trata apenas de estar pronto para dar lances, mas de estar **estrategicamente posicionado** para tirar proveito de cada aspecto do evento.
 
-## Passo 1: Cadastro no Site do Leiloeiro
+## Cadastro no Site do Leiloeiro
 
 Antes de tudo, você precisa estar habilitado para participar do leilão. Isso significa que o **primeiro passo** da sua preparação será se cadastrar no site do leiloeiro responsável pelo evento. Embora o processo de cadastro varie dependendo da plataforma ou do leiloeiro, em geral ele segue um padrão simples.
 
@@ -19,17 +19,17 @@ A maioria dos leiloeiros online exige que você forneça algumas informações b
 
 ### Dica Importante: Antecipe-se
 
-Embora o cadastro seja simples, **não deixe para fazer isso na última hora**. Muitas plataformas exigem que o processo de cadastro seja feito com antecedência, e se você tentar fazer o cadastro minutos antes do leilão começar, pode acabar perdendo a oportunidade. **Faça o cadastro pelo menos 24 horas antes do evento**, garantindo que você não tenha nenhum imprevisto de última hora.
+Embora o cadastro seja simples, **não deixe para fazer isso na última hora**. Muitas plataformas exigem que o processo de cadastro seja feito com antecedência, e se você tentar fazer o cadastro minutos antes do leilão começar, pode acabar perdendo a oportunidade. **Faça o cadastro pelo menos 1 semana antes do evento**, garantindo que você não tenha nenhum imprevisto de última hora ou que prazos para análises de documentação o atrapalhem.
 
-### Exemplo 1: O Caso do Cadastro no Leilão Online
+### O Caso do Cadastro Repentino
 
 Maria, uma investidora iniciante, se cadastrou no site do leilão apenas 30 minutos antes do evento começar. Quando o leilão foi iniciado, ela percebeu que o processo de habilitação exigia o envio de uma cópia digitalizada do seu RG e comprovante de residência. O problema foi que a internet estava lenta, e ela não conseguiu enviar os documentos a tempo. Resultado? Ela perdeu o leilão. Isso poderia ter sido evitado com uma simples antecipação.
 
-### Exemplo 2: O Cadastro Antecipado de João
+### O Cadastro Antecipado de João
 
 João, por outro lado, fez seu cadastro no site do leilão dias antes do evento. Ele foi capaz de revisar todos os documentos exigidos, submeter tudo corretamente e garantir sua habilitação. Quando o leilão começou, João estava pronto para agir, o que lhe permitiu aproveitar uma ótima oportunidade e arrematar um imóvel abaixo do valor de mercado.
 
-## Passo 2: Habilitação para o Leilão
+## Habilitação para o Leilão
 
 Após o cadastro, a maioria dos leilões exige uma habilitação específica para que você possa dar lances. Essa habilitação é um processo de confirmação de que você está legalmente apto a participar, e pode envolver o depósito de uma **caução** ou a assinatura de termos e condições. 
 
@@ -39,7 +39,9 @@ A caução é um valor que você paga antecipadamente, como uma espécie de gara
 
 O valor da caução pode variar de acordo com o leilão, mas é importante que você tenha esse dinheiro separado, pois ele é um pré-requisito para a sua participação efetiva.
 
-### Exemplo de Caução: Como Funciona na Prática
+A exigência de caução varia de acordo com o leilão. Ou seja, em alguns leilões ela será exigida, enquanto em outros não.
+
+### Como Funciona na Prática
 
 Em um leilão de imóveis, o leiloeiro pode exigir que você deposite 5% do valor do lance inicial como caução. Se você for participar de um leilão com imóveis de R$ 200.000,00 de valor inicial, o depósito da caução seria de R$ 10.000,00. Se você não vencer o leilão, esse valor será devolvido. Mas, se você ganhar o imóvel, esse valor será descontado do valor final a ser pago.
 
@@ -47,7 +49,7 @@ Em um leilão de imóveis, o leiloeiro pode exigir que você deposite 5% do valo
 
 Assim como no cadastro, o pagamento da caução deve ser feito com antecedência. Não deixe para resolver isso na última hora, ou você pode acabar sendo impedido de dar lances. Tenha o dinheiro da caução separado e pronto para ser transferido no momento em que for solicitado.
 
-## Passo 3: Definição da Estratégia de Lances
+## Definição da Estratégia de Lances
 
 Agora que você já se cadastrou e habilitou sua participação no leilão, é hora de começar a pensar na sua **estratégia de lances**. Isso é crucial, pois a forma como você se posiciona durante o leilão pode determinar se você vai sair com um bom negócio ou pagar mais do que deveria.
 
@@ -61,15 +63,15 @@ Antes de entrar no leilão, defina **limites claros** para o valor máximo que v
 
 3. **Prepare-se para a Competição**: Os leilões, especialmente os mais atrativos, atraem muitos participantes. Isso significa que você precisará estar **mentalmente preparado** para a competição. Alguns leilões podem ser disputados acirradamente, e o clima de tensão pode fazer você querer desistir. **Mantenha a calma** e se lembre do seu objetivo.
 
-### Exemplo 1: Estratégia de João
+### A Estratégia de João
 
 João definiu um limite claro para o lance e fez sua pesquisa. Quando o leilão começou, ele percebeu que havia muitos participantes interessados no imóvel que ele queria. Mesmo assim, ele manteve a calma e seguiu seu plano, não ultrapassando seu limite. O imóvel foi arrematado por um valor um pouco abaixo do seu teto, e ele saiu com um excelente negócio.
 
-### Exemplo 2: A Euforia de Maria
+### A Euforia de Maria
 
-Maria, ao contrário, ficou muito empolgada com a disputa e acabou subindo seus lances de forma impulsiva, ultrapassando seu limite. No final, ela arrematou um imóvel por um valor muito mais alto do que o estipulado, o que comprometeu a rentabilidade do investimento. Ela aprendeu da maneira difícil que, em leilões, **controle emocional** é tudo.
+Maria ficou muito empolgada com a disputa em leilão e acabou subindo seus lances de forma impulsiva, ultrapassando seu limite. No final, ela arrematou um imóvel por um valor muito mais alto do que o estipulado, o que comprometeu a rentabilidade do investimento. Ela aprendeu da maneira difícil que, em leilões, **controle emocional** é tudo.
 
-## Passo 4: Dicas Práticas para Estar Preparado
+## Dicas Práticas para Estar Preparado
 
 Aqui estão algumas dicas práticas que vão te ajudar a estar **100% preparado** no dia do leilão:
 
