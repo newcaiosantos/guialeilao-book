@@ -10,15 +10,15 @@ O primeiro passo para qualquer análise detalhada do imóvel começa com o **edi
 
 ### O que está no Edital?
 
-1. **Descrição do Imóvel**: O edital deve conter uma descrição detalhada do imóvel, incluindo sua localização, metragem, número de quartos, banheiros, entre outros aspectos importantes. Essa parte pode parecer simples, mas é fundamental para entender o que exatamente você está comprando. Imagine que você está interessado em uma casa e o edital menciona que a área construída é de 100m², mas, ao analisar o imóvel pessoalmente, você percebe que há uma área construída ilegal, o que pode afetar a segurança do negócio. Por isso, a leitura atenta do edital é vital.
+1. **Descrição do Imóvel**: O edital deve conter uma descrição detalhada do imóvel, incluindo sua localização, área, número de quartos, banheiros, vagas de garagem, entre outros aspectos importantes. Essa parte pode parecer simples, mas é fundamental para entender o que exatamente você está comprando. Imagine que você está interessado em uma casa e o edital menciona que a área construída é de 100m², mas, ao analisar o imóvel pessoalmente, você percebe que há uma área construída ilegal, o que pode afetar a segurança do negócio. Por isso, a leitura atenta do edital é vital. Você também deve obter os dados do imóvel a partir de sua matrícula e com isto ter informações completas sobre ele.
 
-2. **Valor de Avaliação**: O edital traz o valor de avaliação do imóvel, que é feito por um perito nomeado pelo juiz. Esse valor, embora não seja o preço de venda, serve como base para os lances no leilão. A avaliação pode ser um bom indicativo do valor de mercado do imóvel, mas é importante entender que, muitas vezes, ele é inferior ao valor real, justamente para atrair compradores para o leilão.
+2. **Valor de Avaliação**: O edital informa o valor de avaliação do imóvel, que é determinado por um especialista (perito) ou um oficial de justiça indicado pelo juiz. Sobre esse valor de avaliação, aplica-se um desconto, estabelecendo o valor mínimo para os lances no leilão. Esse desconto existe para atrair mais compradores. É importante entender que o valor de avaliação pode ser maior ou menor do que o valor que o mercado realmente está disposto a pagar pelo imóvel. Quando a avaliação é feita abaixo do valor de mercado, o desconto fica ainda mais vantajoso para quem deseja investir, pois ele será calculado sobre um valor já abaixo do preço real, aumentando a oportunidade de negócio.
 
-3. **Condições de Pagamento**: No edital, você também encontrará as condições de pagamento do imóvel. Geralmente, os leilões exigem que o vencedor pague um percentual do valor do imóvel imediatamente após a arrematação, com o saldo restante sendo quitado em até 30 dias ou mais. Algumas modalidades de leilão exigem pagamento à vista, outras permitem parcelamento. Cada detalhe sobre isso deve ser muito bem entendido antes de você fazer sua oferta.
+3. **Condições de Pagamento**: No edital, você também encontrará as condições de pagamento do imóvel. Geralmente, os leilões exigem que o vencedor pague um percentual do valor do imóvel imediatamente após a arrematação, com o saldo restante sendo quitado em até 30 dias ou mais. Algumas modalidades de leilão exigem pagamento à vista, outras permitem parcelamento. Em leilões extrajudiciais é comum ser possível realizar o pagamento através de financiamento. Cada detalhe sobre isso deve ser muito bem entendido antes de você fazer sua oferta.
 
 4. **Documentação do Imóvel**: O edital também menciona a situação da documentação do imóvel. É fundamental verificar se a matrícula do imóvel está regularizada, se existem pendências e se ele pode ser transferido para o seu nome sem complicações. Se o imóvel tem problemas jurídicos, o edital costuma alertar sobre isso.
 
-### Exemplo Prático: O Edital do Leilão de uma Casa
+### Exemplo Prático: Pendências Judiciais
 
 Suponha que você tenha encontrado um imóvel interessante em um leilão. O edital descreve a casa como sendo localizada em um bairro em crescimento, com 150m² de área construída, 3 quartos, 2 banheiros e garagem. A avaliação feita pelo perito é de R$ 300.000,00. No entanto, o edital alerta que a casa tem algumas pendências judiciais e que o imóvel está ocupado, ou seja, você teria que lidar com a questão da desocupação. 
 
@@ -60,6 +60,8 @@ Imagine que você está interessado em um imóvel em leilão. Ao verificar o sit
 
 Agora, chegamos a um ponto crucial: **a visita presencial ao imóvel**. Mesmo que você tenha todas as informações necessárias nos documentos, como o edital e a matrícula, a visita presencial é fundamental. Isso porque as fotos e descrições fornecidas nos editais nem sempre refletem com precisão o estado real do imóvel.
 
+Saiba que, na maioria das vezes, não será possível visitar o imóvel por dentro, especialmente se ele estiver ocupado ou se o leiloeiro não permitir essa visitação. Nesses casos, faça uma visita para verificar o imóvel por fora. Também é útil falar com o síndico, se for um apartamento, ou com os vizinhos, pois eles podem fornecer informações importantes para ajudá-lo na sua análise.
+
 ### O que Observar na Visita?
 
 1. **Condições Estruturais**: Verifique se o imóvel está bem conservado e se a estrutura está em boas condições. Preste atenção em possíveis rachaduras, infiltrações, problemas elétricos e hidráulicos. Embora reformas possam ser feitas, esses problemas podem significar custos imprevistos.
@@ -77,5 +79,3 @@ Você está interessado em uma casa que parece ter uma boa localização e um pr
 A **análise minuciosa do imóvel** é um processo essencial para garantir que você faça um bom negócio no leilão de imóveis. Desde a leitura cuidadosa do edital, a verificação da matrícula, a pesquisa sobre dívidas e processos judiciais, até a visita presencial ao imóvel, cada etapa do processo tem um papel fundamental na sua tomada de decisão.
 
 Lembre-se de que **informação é poder**. Quanto mais você souber sobre o imóvel e sua situação jurídica, maior será a sua segurança ao fazer uma oferta. E, por mais que a tentação de comprar algo abaixo do valor de mercado seja grande, nunca subestime a importância de uma análise detalhada. Afinal, o barato pode sair caro.
-
-No próximo capítulo, vamos falar sobre como **estruturar sua oferta** e como se preparar para competir no leilão de maneira estratégica e inteligente. Com as ferramentas que você adquiriu até aqui, você estará cada vez mais preparado para garantir bons negócios e alcançar o sucesso no mercado de leilões de imóveis.
