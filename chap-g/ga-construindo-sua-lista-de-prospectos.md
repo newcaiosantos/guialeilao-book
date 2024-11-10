@@ -6,7 +6,7 @@ O que muitas pessoas não sabem é que o segredo não está apenas em encontrar 
 
 Neste capítulo, vamos explorar como você pode construir uma lista de prospectos sólida, com foco na **avaliação crítica dos imóveis**, **no entendimento dos riscos envolvidos** e na **filtragem eficaz** das opções. Ao final deste capítulo, você estará pronto para identificar quais imóveis merecem sua atenção e quais devem ser descartados, sem perder tempo nem dinheiro.
 
-## A Importância de uma Abordagem Crítica:
+## A Importância de uma Abordagem Crítica
 
 A primeira lição que você precisa internalizar é que a construção da lista de prospectos não deve ser feita com base apenas no preço inicial do imóvel ou no quão chamativo ele parece à primeira vista. O processo envolve uma análise crítica de diversos fatores, que vão desde a localização até as condições físicas e jurídicas do imóvel. 
 
@@ -24,7 +24,7 @@ Vamos imaginar que você encontrou uma casa em um bairro que, à primeira vista,
 
 Agora, imagine outro cenário: você encontra um apartamento em um bairro em desenvolvimento, com preço inicial bem abaixo do mercado. Ao fazer sua análise, descobre que o imóvel não tem pendências jurídicas, a documentação está regularizada, e a área em que está localizado tem grande potencial de valorização. Além disso, a infraestrutura do apartamento está boa, com poucas melhorias necessárias. Nesse caso, a análise crítica revela que o imóvel possui um grande potencial de valorização nos próximos anos, o que o torna uma excelente oportunidade de investimento.
 
-## Como Filtrar Imóveis Eficazmente:
+## Como Filtrar Imóveis Eficazmente
 
 Com a análise crítica em mente, a próxima etapa é saber como **filtrar eficazmente** os imóveis que você está avaliando. Em leilões, há sempre uma grande quantidade de imóveis disponíveis, e o maior desafio é saber quais deles valem realmente a pena investir. Isso significa que você deve desenvolver critérios claros para tomar sua decisão.
 
@@ -83,7 +83,7 @@ Imagine que você tenha selecionado 10 imóveis em um leilão e agora precisa fi
 
 Com essas informações, você pode visualizar rapidamente quais imóveis atendem melhor aos seus critérios e priorizar aqueles que oferecem as melhores oportunidades de lucro. Note que, ao criar esses critérios de avaliação, você consegue filtrar imóveis que, à primeira vista, pareciam bons, mas que, no final, não se encaixam no seu perfil de investidor.
 
-## A Importância de Avaliar os Riscos:
+## A Importância de Avaliar os Riscos
 
 Em qualquer investimento, a **avaliação de riscos** é um aspecto essencial. E no mercado de leilões de imóveis, onde as oportunidades podem parecer mais atraentes devido aos preços baixos, entender os riscos envolvidos é crucial para não cair em armadilhas. 
 
@@ -93,7 +93,7 @@ Os riscos podem variar de **pendências jurídicas** e **problemas de documenta�
 
 Vamos imaginar que você encontrou um imóvel com preço muito atrativo, mas ao investigar mais a fundo, você percebe que ele está envolvido em um processo de execução fiscal e tem uma dívida de IPTU significativa. Esse é um risco que pode afetar sua capacidade de revender ou gerar renda com o imóvel. Se você não estiver disposto a lidar com esses riscos, é melhor deixar esse imóvel de fora da sua lista de prospectos.
 
-## Conclusão:
+## Conclusão
 
 Construir uma lista de prospectos é uma das etapas mais importantes no processo de investimento em leilões de imóveis. Ao adotar uma abordagem crítica, estabelecer critérios claros e avaliar os riscos de cada imóvel, você aumenta significativamente suas chances de fazer bons negócios e evitar prejuízos. 
 

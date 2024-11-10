@@ -4,7 +4,7 @@ O que você imagina quando ouve a palavra “leilão”? Talvez o primeiro pensa
 
 Este capítulo é a sua porta de entrada para o universo dos leilões imobiliários. Vamos passar por tudo o que você precisa entender para se sentir seguro e preparado para dar os primeiros passos nesse tipo de investimento. Ao final, você perceberá que o leilão de imóveis não é algo tão distante da realidade de investidores iniciantes como você.
 
-## O que são Leilões Imobiliários?:
+## O que são Leilões Imobiliários?
 
 Leilões imobiliários são eventos nos quais imóveis são vendidos, geralmente por um valor abaixo do mercado, com o objetivo de quitar dívidas. Esses leilões acontecem tanto por ordem judicial quanto extrajudicial, e podem envolver imóveis que foram retomados por bancos ou até mesmo propriedades que pertencem a pessoas em dificuldades financeiras.
 
@@ -34,7 +34,7 @@ Patrícia, uma corretora, arrematou o imóvel no leilão por um preço baixo, fe
 
 Como você pode ver, os leilões imobiliários podem ter várias origens, mas o ponto central é que eles são uma oportunidade de adquirir bens de valor por preços vantajosos. A chave está em entender como funciona o processo e se posicionar de maneira estratégica.
 
-## Leilões Judiciais x Leilões Extrajudiciais:
+## Leilões Judiciais x Leilões Extrajudiciais
 
 Agora, vamos diferenciar as duas formas mais comuns de leilão imobiliário: o **judicial** e o **extrajudicial**. 
 
@@ -82,7 +82,7 @@ Embora o processo seja extrajudicial, ele segue um conjunto de normas e regulaç
 
 Em resumo, o leilão extrajudicial oferece ao credor uma solução mais ágil para recuperar o valor emprestado, especialmente em situações que envolvem **alienação fiduciária** de imóveis, sendo amparado por um conjunto robusto de normas que buscam garantir a transparência e a equidade do processo.
 
-## Vantagens e Desvantagens dos Leilões Imobiliários:
+## Vantagens e Desvantagens dos Leilões Imobiliários
 
 Agora que você já entende o básico sobre o que são os leilões imobiliários e como eles funcionam, vamos falar sobre as **vantagens** e as **desvantagens** que você deve considerar ao entrar nesse tipo de investimento.
 
@@ -102,7 +102,7 @@ Agora que você já entende o básico sobre o que são os leilões imobiliários
 
 3. **Riscos de Não Conseguir Visitar o Imóvel**: Em muitos leilões, o comprador não tem acesso ao imóvel antes da arrematação. Isso pode ser arriscado, pois não se sabe exatamente em que condição o imóvel está.
 
-## Conclusão:
+## Conclusão
 
 Os leilões imobiliários representam uma excelente oportunidade para quem quer fazer bons investimentos, mas também apresentam riscos. Como qualquer tipo de investimento, é necessário cautela, paciência e conhecimento. O segredo do sucesso nos leilões imobiliários está na preparação: saber o que você está comprando, qual o preço de mercado e o que pode dar errado.
 
