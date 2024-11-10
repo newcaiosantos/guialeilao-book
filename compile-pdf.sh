@@ -5,4 +5,4 @@ pandoc \
   --metadata author="Caio Santos" \
   --template=template.latex \
   --pdf-engine=xelatex \
-  --lua-filter=chapter-break.lua
+  --lua-filter=filter.lua
