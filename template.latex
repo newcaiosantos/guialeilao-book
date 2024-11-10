@@ -22,7 +22,10 @@
 \titleformat{\chapter}[display]
     {\normalfont\huge\bfseries}{\chaptername\ \thechapter}{20pt}{\Huge}
 \titleformat{\section}[block]{\normalfont\Large\bfseries}{}{0em}{}  % No section number
-\titleformat{\subsection}[runin]{\normalfont\normalsize\bfseries}{}{0em}{}  % No subsection number
+\titleformat{\subsection}[runin]
+  {\normalfont\normalsize\bfseries}{}{0em}{}  % Removes the subsection number
+  [:]  % Adds a colon at the end of the subsection header text
+
 
 % Adjusting paragraph spacing and indentation
 \setlength{\parskip}{1em}  % Adds extra space between paragraphs
