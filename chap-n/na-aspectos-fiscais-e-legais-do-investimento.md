@@ -1,10 +1,12 @@
 # Impostos e Aspectos Legais: O Que Você Precisa Saber para Evitar Surpresas
 
-Investir em imóveis de leilão pode ser extremamente lucrativo, mas como em qualquer investimento, envolve uma série de obrigações fiscais e legais. Muitas vezes, iniciantes se concentram apenas nas oportunidades de lucro e acabam negligenciando a parte burocrática e tributária. No entanto, compreender as implicações fiscais do seu investimento é tão importante quanto saber identificar um bom imóvel no leilão.
+Investir em imóveis de leilão pode ser extremamente lucrativo, mas, como qualquer investimento, envolve uma série de obrigações fiscais e legais. Muitos iniciantes se concentram apenas nas oportunidades de lucro e acabam negligenciando a parte burocrática e tributária. Porém, compreender as implicações fiscais do seu investimento é tão importante quanto saber identificar um bom imóvel no leilão.
 
-Neste capítulo, vamos abordar detalhadamente os aspectos fiscais e legais do investimento em imóveis, especialmente em leilões. Você aprenderá sobre suas **obrigações tributárias**, como o **cálculo do imposto de renda sobre ganho de capital**, e as **implicações legais** de não cumprir com as normativas fiscais. Além disso, discutiremos a importância de estar em conformidade com a legislação local para evitar problemas legais que possam comprometer o sucesso do seu investimento.
+Neste capítulo, faremos uma **revisão detalhada** dos impostos e aspectos legais do investimento em imóveis, especialmente os que surgem em leilões. Embora já tenhamos abordado alguns desses pontos em outros momentos do livro, aqui vamos nos aprofundar um pouco mais e adicionar informações que podem ser fundamentais para você se manter dentro da legalidade e otimizar seus ganhos. 
 
-A seguir, exploraremos tudo o que você precisa saber para realizar seu investimento com segurança, respeitando as leis e pagando os impostos corretamente.
+Você aprenderá sobre suas **obrigações tributárias**, como calcular o **imposto de renda sobre ganho de capital**, e as **implicações legais** de não cumprir com as normativas fiscais. Além disso, abordaremos a importância de estar em conformidade com a legislação local para evitar problemas que possam comprometer o sucesso do seu investimento.
+
+A seguir, exploraremos tudo o que você precisa saber para realizar seus investimentos com segurança, respeitando as leis e pagando os impostos corretamente, sem surpresas no futuro.
 
 ## Implicações Fiscais do Investimento em Imóveis
 
