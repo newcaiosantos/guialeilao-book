@@ -68,6 +68,6 @@ Ignorar as obrigações fiscais e legais pode resultar em graves consequências.
 
 Portanto, cumprir rigorosamente as obrigações fiscais e legais é crucial para o sucesso do seu investimento. Sempre mantenha a documentação em dia, pague os impostos no prazo correto e esteja preparado para lidar com qualquer pendência de forma legal e transparente.
 
-## Conclusão
+
 
 Investir em imóveis de leilão é uma excelente oportunidade para quem deseja obter lucros rápidos e expressivos, mas também exige uma atenção cuidadosa às questões fiscais e legais. A compreensão de como funcionam os impostos sobre ganho de capital, ITBI e IPTU, além da conformidade com a legislação local, são essenciais para garantir que você não enfrente problemas futuros.

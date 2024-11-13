@@ -102,7 +102,7 @@ Agora que você já entende o básico sobre o que são os leilões imobiliários
 
 3. **Riscos de Não Conseguir Visitar o Imóvel**: Em muitos leilões, o comprador não tem acesso ao imóvel antes da arrematação. Isso pode ser arriscado, pois não se sabe exatamente em que condição o imóvel está.
 
-## Conclusão
+
 
 Os leilões imobiliários representam uma excelente oportunidade para quem quer fazer bons investimentos, mas também apresentam riscos. Como qualquer tipo de investimento, é necessário cautela, paciência e conhecimento. O segredo do sucesso nos leilões imobiliários está na preparação: saber o que você está comprando, qual o preço de mercado e o que pode dar errado.
 

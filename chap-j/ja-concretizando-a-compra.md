@@ -53,6 +53,6 @@ Após o pagamento do lance, é hora de iniciar a transferência do imóvel para 
 
 A etapa de documentação e registro do imóvel é tão importante que dediquei um capítulo exclusivo a ela. Portanto é fundamental que atente-se e não perca detalhes.
 
-## Conclusão
+
 
 Arrematar um imóvel no leilão é uma conquista, mas a verdadeira vitória está em **concretizar a compra de forma segura e sem contratempos**. Afinal, o que é um bom negócio se você não seguir os passos corretamente? Por isso, preste atenção em cada detalhe do processo pós-leilão: pagamento da comissão do leiloeiro, geração do boleto, documentação necessária, e registro do imóvel. Com paciência, organização e atenção aos detalhes, você vai garantir que a sua compra seja segura, sem complicações e, o mais importante, rentável. **Esse é o segredo dos investidores bem-sucedidos**: saber fazer a transação corretamente, do início ao fim.

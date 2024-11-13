@@ -16,7 +16,7 @@ Luana, uma investidora iniciante, participou de um leilão que estava acontecend
 
 Ricardo, por outro lado, já sabia que o **controle emocional** era essencial. Ele fez um planejamento minucioso, estabeleceu um **limite máximo de lance** e se preparou mentalmente para as oscilações do leilão. Quando os lances começaram a subir e a pressão aumentava, Ricardo manteve sua calma e não se deixou levar pela competição. Ele levou o imóvel por um valor abaixo do que muitos pagariam por impulso, saindo com uma excelente negociação.
 
-### Conclusão Psicológica
+### Psicologia
 
 Em resumo, **manter a calma** é fundamental para não ser vítima da emoção que o leilão pode gerar. Saber tomar decisões racionais e não ceder à tentação de ultrapassar seus limites financeiros é o que diferencia um investidor inteligente de um que toma decisões por impulso. **Sempre lembre-se**: o leilão é uma disputa, mas você não precisa entrar nela a qualquer custo. O objetivo é **adquirir o imóvel por um preço que lhe permita lucrar posteriormente**, e não vencer a todo custo.
 
@@ -72,6 +72,6 @@ A primeira coisa que você deve fazer é **entender como seus concorrentes se co
 
 Em muitos casos, a paciência é a chave. **Fique atento aos lances**, observe como os outros participantes reagem e, quando o momento certo surgir, faça seu lance com confiança.
 
-## Conclusão
+
 
 No final, as **estratégias de lance** que você escolher e a maneira como vai lidar com a emoção do leilão vão definir seu sucesso ou fracasso. Ao controlar suas emoções, adotar uma estratégia adequada e entender o comportamento da concorrência, você estará em uma posição muito mais forte para arrematar imóveis com uma **boa rentabilidade**. Lembre-se: a calma, a paciência e a estratégia são os ingredientes secretos para o sucesso em leilões de imóveis.

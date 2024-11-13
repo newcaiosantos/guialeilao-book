@@ -81,6 +81,6 @@ Aqui estão algumas dicas práticas que vão te ajudar a estar **100% preparado*
 4. **Mantenha a calma**: Não deixe a adrenalina tomar conta. **Seja estratégico** e siga os limites que você estabeleceu para seu lance.
 5. **Esteja pronto para agir rapidamente**: Em leilões rápidos, as oportunidades surgem de forma inesperada. Esteja atento para dar seu lance no momento exato.
 
-## Conclusão
+
 
 A preparação para o leilão é um processo crítico e detalhado. Com o cadastro realizado, a habilitação feita e a estratégia de lances bem definida, você estará **pronto para aproveitar as oportunidades** que surgirem e aumentar suas chances de sucesso. Lembre-se sempre: **planejamento é a chave** para conquistar um bom negócio em leilões de imóveis.

@@ -74,7 +74,7 @@ Saiba que, na maioria das vezes, não será possível visitar o imóvel por dent
 
 Você está interessado em uma casa que parece ter uma boa localização e um preço interessante. No entanto, ao visitar o imóvel, você percebe que a casa tem problemas de infiltração nas paredes e que o teto está comprometido, o que exigirá uma reforma mais cara do que você esperava. Sem a visita, esses problemas poderiam ter passado despercebidos, e o imóvel teria se tornado um verdadeiro pesadelo para você.
 
-## Conclusão
+
 
 A **análise minuciosa do imóvel** é um processo essencial para garantir que você faça um bom negócio no leilão de imóveis. Desde a leitura cuidadosa do edital, a verificação da matrícula, a pesquisa sobre dívidas e processos judiciais, até a visita presencial ao imóvel, cada etapa do processo tem um papel fundamental na sua tomada de decisão.
 

@@ -91,6 +91,6 @@ Imagens de alta qualidade são essenciais para atrair a atenção de compradores
 
 Hoje em dia, a maioria das negociações imobiliárias começa na internet. Use plataformas especializadas em imóveis e não se esqueça de incluir uma descrição detalhada, com informações sobre a localização, o tamanho do imóvel e as características mais atraentes.
 
-## Conclusão
+
 
 Preparar um imóvel para **venda ou locação** é uma etapa crucial para garantir o sucesso do seu investimento. A chave para maximizar seus lucros está em entender o mercado, fazer as reformas certas e contar com o auxílio de profissionais experientes. A escolha entre vender ou alugar depende das suas necessidades financeiras e dos **objetivos de longo prazo**, mas, em ambos os casos, o segredo do sucesso está no planejamento e na execução cuidadosa de cada etapa.

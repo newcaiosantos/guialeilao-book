@@ -60,6 +60,6 @@ Da mesma forma, os serviços de energia elétrica e gás devem ser transferidos 
 
 A transferência de titularidade é um processo simples, mas que deve ser feito com atenção. Para cada serviço — água, luz, gás e até mesmo o telefone, se houver — poderá ser necessário apresentar documentos específicos, como a escritura do imóvel ou o contrato de compra e venda, além de documentos pessoais (RG, CPF).
 
-## Conclusão: Fique Em Dia com Suas Responsabilidades
+
 
 Agora que você conhece todas as etapas necessárias para garantir que o imóvel adquirido em leilão esteja livre de pendências, é fundamental manter a organização e o controle sobre as datas de vencimento das contas e dos impostos. Negociar as pendências, sempre que necessário, e manter uma boa comunicação com as prestadoras de serviços e as administrações de condomínio ajudará você a manter as finanças do seu imóvel em dia. Dessa forma, seu investimento não só estará protegido contra problemas futuros, mas você também garantirá que ele se torne uma fonte sólida de rentabilidade, seja pela venda ou pelo aluguel.

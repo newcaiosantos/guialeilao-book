@@ -55,6 +55,6 @@ Para que a transação seja bem-sucedida, é fundamental que você esteja atento
 - **Esteja ciente dos prazos**: o pagamento do ITBI e o registro devem ser feitos dentro dos prazos estabelecidos para evitar juros e complicações.
 - **Mantenha toda a documentação organizada**: isso facilitará o processo de registro e evitará contratempos.
 
-## Conclusão
+
 
 Concluída a lavratura da escritura, o pagamento do ITBI e o registro do imóvel, você finalmente será o **proprietário legítimo** do imóvel arrematado em leilão. A documentação e o registro são etapas fundamentais, que exigem atenção e cuidado, mas quando seguidas corretamente, garantem a segurança jurídica da transação e permitem que você aproveite o investimento com tranquilidade.

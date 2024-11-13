@@ -84,6 +84,6 @@ Em qualquer investimento, é fundamental considerar os **riscos envolvidos**. Ao
 - **Questões estruturais**: O imóvel pode precisar de uma reforma significativa, o que pode aumentar muito o custo do investimento.
 - **Valor de revenda**: Em alguns casos, a dificuldade em revender ou alugar o imóvel pode ser um risco, especialmente se a localização não for a ideal.
 
-## Conclusão
+
 
 A pesquisa e identificação de oportunidades são habilidades cruciais para o sucesso no mercado de leilões de imóveis. Com paciência, dedicação e as ferramentas certas, você pode encontrar imóveis com excelente potencial de valorização e maximizar o seu retorno sobre o investimento. Lembre-se sempre de que a **informação é a chave**: quanto mais você souber sobre o imóvel e o mercado em que está inserido, maior será sua chance de sucesso.
