@@ -1,4 +1,4 @@
-# Desocupação do Imóvel
+# Desocupação: Como Lidar com Ex-proprietários ou Inquilinos
 
 A **desocupação do imóvel** é, sem dúvida, uma das etapas mais desafiadoras e delicadas do processo de aquisição de imóveis em leilão. Mesmo que você tenha arrematado um imóvel com todas as condições de negociação e legalidade garantidas, é possível que ele ainda esteja ocupado por antigos moradores, locatários ou até pessoas que invadiram o local. Essa situação pode criar dificuldades e gerar insegurança para o novo proprietário, que deseja assumir a posse do bem.
 

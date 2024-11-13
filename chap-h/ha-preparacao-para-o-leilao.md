@@ -1,4 +1,4 @@
-# Preparação para o Leilão
+# Preparando-se para o Leilão: O Que Fazer para Chegar à Frente
 
 Chegou o momento que você estava esperando. O leilão, o ápice de todo o seu trabalho de pesquisa e análise, está prestes a acontecer. Tudo o que você fez até agora se transformará em ação. Neste capítulo, vou te guiar nos passos necessários para garantir que você esteja **totalmente preparado** para o leilão, pronto para fazer ofertas inteligentes e aproveitar todas as oportunidades que surgirem. 
 

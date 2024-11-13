@@ -1,4 +1,4 @@
-# Documentação e Registro do Imóvel
+# Documentação e Regularização: Como Garantir que Seu Imóvel Está Legalizado
 
 Agora que você arrematou o imóvel e completou as etapas iniciais do processo, é hora de tratar da parte burocrática: a **documentação e o registro**. Esses passos são cruciais para que você se torne o **proprietário legítimo** do imóvel adquirido no leilão e para garantir que a transação seja formalizada de maneira correta e segura. Neste capítulo, vamos explorar de maneira detalhada todo o processo de **lavratura da escritura**, **pagamento do ITBI** (Imposto de Transmissão de Bens Imóveis) e o **registro do imóvel no cartório**.
 

@@ -1,4 +1,4 @@
-# Preparação para a Venda ou Locação
+# Vender ou Alugar: Como Tirar o Máximo Proveito do Seu Imóvel
 
 Você finalmente arrematou o imóvel no leilão, passou por todo o processo burocrático e agora tem em mãos uma excelente oportunidade de investimento. Mas o trabalho não acaba aí. Agora, você deve decidir o próximo passo: **vender ou alugar** o imóvel? Essa é uma das decisões mais importantes, pois afetará diretamente seus lucros e os resultados do seu investimento.
 

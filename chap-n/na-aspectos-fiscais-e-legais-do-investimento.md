@@ -1,4 +1,4 @@
-# Aspectos Fiscais e Legais do Investimento
+# Impostos e Aspectos Legais: O Que Você Precisa Saber para Evitar Surpresas
 
 Investir em imóveis de leilão pode ser extremamente lucrativo, mas como em qualquer investimento, envolve uma série de obrigações fiscais e legais. Muitas vezes, iniciantes se concentram apenas nas oportunidades de lucro e acabam negligenciando a parte burocrática e tributária. No entanto, compreender as implicações fiscais do seu investimento é tão importante quanto saber identificar um bom imóvel no leilão.
 

@@ -1,4 +1,4 @@
-# Planejamento Financeiro
+# Antes de Investir: Como Planejar Seu Dinheiro para o Sucesso
 
 Antes de se aventurar no mundo dos leilões de imóveis, é essencial entender que, por trás de cada arremate, cada lance e cada oportunidade, existe uma estratégia financeira sólida. O que muitos iniciantes não percebem é que o sucesso em leilões não depende apenas de saber "onde" e "como" comprar um imóvel, mas também de como você gerencia os recursos financeiros envolvidos no processo. E é exatamente sobre isso que vamos falar neste capítulo: o planejamento financeiro.
 

@@ -1,4 +1,4 @@
-# Pesquisa e Identificação de Oportunidades
+# Onde Encontrar Oportunidades: A Arte da Pesquisa no Mercado de Leilões
 
 Quando você começa a se aventurar no universo dos investimentos em imóveis de leilão, uma das primeiras e mais importantes habilidades que precisa desenvolver é a capacidade de **identificar oportunidades valiosas**. Encontrar o imóvel certo, no momento certo e pelo preço certo pode ser a chave para transformar seu investimento em um verdadeiro sucesso. E, ao contrário do que muitos pensam, essa habilidade não depende apenas de sorte, mas de pesquisa e estratégia.
 

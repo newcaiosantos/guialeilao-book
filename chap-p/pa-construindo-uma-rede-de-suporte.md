@@ -1,4 +1,4 @@
-# Construindo uma Rede de Suporte
+# Criando uma Rede de Contatos: Como Construir Suporte para Seus Investimentos
 
 Investir em imóveis de leilão pode parecer uma jornada solitária, onde a habilidade de identificar boas oportunidades, realizar uma análise minuciosa e concluir transações lucrativas está em suas mãos. No entanto, uma das chaves mais poderosas para o sucesso no mercado imobiliário não se encontra apenas nas habilidades técnicas ou na análise individual de imóveis. Ela está nas **conexões e relacionamentos** que você constrói ao longo de sua trajetória. O sucesso, muitas vezes, depende da sua **rede de suporte**.
 
