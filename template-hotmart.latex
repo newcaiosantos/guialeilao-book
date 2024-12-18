@@ -65,15 +65,6 @@
 
 \begin{document}
 
-% Title Page
-\begin{titlepage}
-    \centering
-    \vspace*{2in}
-    {\Huge \textbf{Guia Definitivo para Leilões de Imóveis}}\\
-    \vfill
-    {\large \textit{Copyright \textcopyright \, Leilão de Milhões}}
-\end{titlepage}
-
 % Table of Contents
 \newpage
 \tableofcontents
