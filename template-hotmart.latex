@@ -1,0 +1,85 @@
+\documentclass[14pt,oneside]{book} % Book document class with 14pt font size and one-sided layout
+\usepackage[utf8]{inputenc} % Ensures UTF-8 encoding for the document
+\usepackage{graphicx} % For handling images and graphics
+\usepackage{hyperref} % For hyperlinks within the document
+\usepackage{microtype} % For better typography
+\usepackage{geometry} % For custom page margins and layout adjustments
+\usepackage{fancyhdr} % For customizing headers and footers
+\usepackage{titlesec} % For customizing title formats
+\usepackage[brazil]{babel} % Language set to Brazilian Portuguese
+\usepackage{enumitem} % For flexible list customization
+\usepackage{amsmath, amsfonts, mathrsfs} % Mathematical symbols and fonts
+\usepackage{tikz} % Graphics and illustrations
+\usepackage{fontspec} % Required for custom fonts (use XeLaTeX or LuaLaTeX)
+\usepackage{setspace}
+
+\setstretch{1.5} % Define o espaçamento entre linhas (1.5 é o espaçamento intermediário)
+
+% Configurar a fonte principal para 14pt
+\usepackage{extsizes} % Extende opções de tamanho de fonte
+\renewcommand{\normalsize}{\fontsize{14}{16}\selectfont} % Define 14pt e ajuste de altura de linha
+\renewcommand{\large}{\fontsize{16}{18}\selectfont} % Ajuste para \large
+\renewcommand{\huge}{\fontsize{18}{20}\selectfont} % Ajuste para \huge
+
+% Corrige erro \tightlist gerado pelo Pandoc
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}}
+
+% Set Roboto as the main font
+\setmainfont{Roboto} % Usa a fonte Roboto no sistema
+
+% Custom page layout
+\geometry{top=1.0in, bottom=1.0in, left=1.0in, right=1.0in, includeheadfoot}
+
+% Chapter and Section Formatting
+\titleformat{\chapter}[display]
+    {\normalfont\huge\bfseries}{\chaptername\ \thechapter}{20pt}{\Huge}
+\titleformat{\section}[block]{\normalfont\Large\bfseries}{}{0em}{}
+
+% Paragraph customization
+\setlength{\parskip}{1em}  % Space between paragraphs
+\setlength{\parindent}{32pt}  % Paragraph indentation
+
+% Custom header and footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\leftmark}
+\fancyhead[R]{\thepage}
+\fancyfoot[C]{\thepage}
+
+% Hyperlink configuration
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    urlcolor=blue,
+    pdfborder={0 0 0}
+}
+
+% Metadata
+\title{Segredos dos Leilões de Imóveis}
+\author{Leilão de Milhões}
+\date{}
+\setcounter{secnumdepth}{0} % Define até qual nível as seções serão numeradas
+\setcounter{tocdepth}{1}    % Define até qual nível as seções estarão no sumário
+
+\begin{document}
+
+% Title Page
+\begin{titlepage}
+    \centering
+    \vspace*{2in}
+    {\Huge \textbf{Guia Definitivo para Leilões de Imóveis}}\\
+    \vfill
+    {\large \textit{Copyright \textcopyright \, Leilão de Milhões}}
+\end{titlepage}
+
+% Table of Contents
+\newpage
+\tableofcontents
+\newpage
+
+% Main content placeholder
+$body$
+
+\end{document}
