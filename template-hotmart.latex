@@ -29,7 +29,7 @@
 \setmainfont{Roboto} % Usa a fonte Roboto no sistema
 
 % Custom page layout
-\geometry{top=1.0in, bottom=1.0in, left=1.0in, right=1.0in, includeheadfoot}
+\geometry{a4paper, top=1.0in, bottom=1.0in, left=1.0in, right=1.0in, includeheadfoot}
 
 % Chapter and Section Formatting
 \titleformat{\chapter}[display]

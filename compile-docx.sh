@@ -4,5 +4,5 @@ pandoc \
   -s \
   -t docx \
   -f markdown \
-  --metadata title="Segredos dos Leilões Imobiliários" \
+  --metadata title="Guia Definitivo Para Leilão de Imóveis" \
   --metadata author="Caio Santos" \
