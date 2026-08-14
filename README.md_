@@ -1,19 +1,82 @@
-Como montar o PDF final
+GUIA LEILAO — como gerar o PDF de venda
 
-1. ./build-cover.sh
-   Gera capa.pdf e last-page.pdf a partir do design da marca (guia-leilao.pdf).
-   As fontes ficam em cover/: brand.tex tem as cores e a tipografia,
-   capa.tex e last-page.tex tem o texto de cada pagina.
-   Precisa de xelatex e ghostscript.
 
-2. ./compile-pdf.sh
-   Compila os capitulos em markdown, gerando o compiled.pdf.
+O CAMINHO CURTO
 
-3. pdftk capa.pdf compiled.pdf last-page.pdf cat output final.pdf
-   Junta tudo. Pronto, final.pdf e o produto.
+    ./build.sh
 
-Identidade visual (extraida de guia-leilao.pdf)
-  fundo  #0B444B
-  creme  #E8D8C1
-  marca  Garet (reaproveitada do proprio design, em vetor)
-  textos Montserrat
+Faz tudo e cospe o final.pdf, pronto pra subir na Hotmart:
+capa + miolo + ultima pagina, em A4.
+
+
+O QUE ACONTECE POR TRAS
+
+O build.sh so chama os tres passos abaixo, em ordem. Da pra rodar cada um
+sozinho quando voce mexeu so numa parte:
+
+  1. ./build-cover.sh    ->  capa.pdf e last-page.pdf
+     Desenha a capa e a ultima pagina a partir do design da marca
+     (guia-leilao.pdf). Rode quando mexer no visual.
+
+  2. ./compile-pdf.sh    ->  compiled.pdf
+     Junta todos os .md dos capitulos e compila o miolo.
+     Rode quando mexer no texto do livro.
+
+  3. pdftk capa.pdf compiled.pdf last-page.pdf cat output final.pdf
+     Cola as tres partes. E so isso mesmo.
+
+
+MEXENDO NO TEXTO DO LIVRO
+
+Os capitulos sao os .md dentro das pastas chap-*. O compile-pdf.sh pega
+TODOS os .md do repositorio e ordena por nome de arquivo — por isso as
+pastas sao chap-a, chap-b, chap-c... a ordem alfabetica e a ordem do livro.
+
+Cuidado: qualquer .md novo que voce criar aqui entra no livro. Por isso
+este arquivo se chama README.md_ e nao README.md.
+
+
+MEXENDO NA CAPA E NA ULTIMA PAGINA
+
+Tudo mora na pasta cover/:
+
+  brand.tex       cores, fontes e o logotipo. Mexa aqui pra mudar o visual.
+  capa.tex        o texto da capa (titulo, promessa, autor).
+  last-page.tex   o texto da ultima pagina (a chamada pro site).
+
+Depois de editar, rode ./build-cover.sh (ou ./build.sh) e abra o resultado.
+
+O logotipo nao e redesenhado: o build-cover.sh extrai o "Guia Leilao" de
+dentro do guia-leilao.pdf, jogando fora o fundo e mantendo so o texto em
+vetor. Ou seja, a marca no PDF e exatamente a do design original, na fonte
+Garet. Se um dia trocar o design, e so substituir o guia-leilao.pdf — mas
+confira o recorte (o trim= em brand.tex) porque ele depende da posicao do
+logotipo dentro daquele arquivo.
+
+Identidade visual:
+  fundo   #0B444B
+  creme   #E8D8C1
+  marca   Garet (vem do proprio design)
+  textos  Montserrat
+
+
+OUTROS FORMATOS
+
+  ./compile-html.sh   ->  compiled.html
+  ./compile-docx.sh   ->  compiled.docx
+
+Esses dois geram so o miolo, sem capa.
+
+
+O QUE PRECISA TER INSTALADO
+
+  brew install pandoc ghostscript pdftk-java
+  brew install --cask mactex        (o xelatex vem aqui)
+
+O build.sh avisa se faltar alguma coisa antes de comecar.
+
+
+ARQUIVOS QUE SAO GERADOS (nao edite na mao, o build sobrescreve)
+
+  compiled.pdf, compiled.html, compiled.docx, cover/logotipo.pdf,
+  capa.pdf, last-page.pdf, final.pdf
