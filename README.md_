@@ -1,7 +1,19 @@
-Como colocar uma capa
+Como montar o PDF final
 
-Crie a capa no Canva e exporte seu pdf pra capa.pdf
-Compile este pdf com o script ./compile-pdf.sh, gerando o compiled.pdf
-Rode este comando:
-pdftk capa.pdf compiled.pdf last-page.pdf cat output final.pdf
-Pronto, final.pdf fará o merge
+1. ./build-cover.sh
+   Gera capa.pdf e last-page.pdf a partir do design da marca (guia-leilao.pdf).
+   As fontes ficam em cover/: brand.tex tem as cores e a tipografia,
+   capa.tex e last-page.tex tem o texto de cada pagina.
+   Precisa de xelatex e ghostscript.
+
+2. ./compile-pdf.sh
+   Compila os capitulos em markdown, gerando o compiled.pdf.
+
+3. pdftk capa.pdf compiled.pdf last-page.pdf cat output final.pdf
+   Junta tudo. Pronto, final.pdf e o produto.
+
+Identidade visual (extraida de guia-leilao.pdf)
+  fundo  #0B444B
+  creme  #E8D8C1
+  marca  Garet (reaproveitada do proprio design, em vetor)
+  textos Montserrat

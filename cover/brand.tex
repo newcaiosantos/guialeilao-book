@@ -1,0 +1,53 @@
+% Identidade visual Guia Leilao — extraida de guia-leilao.pdf
+% Fundo: #0B444B  |  Creme: #E8D8C1  |  Tipografia da marca: Garet
+%
+% O logotipo vem de logotipo.pdf, gerado por build-cover.sh: e o proprio
+% design, sem o fundo rasterizado, restando so o texto vetorial em Garet.
+% Assim o fundo do PDF e desenhado aqui e nao sobra emenda no recorte.
+
+\usepackage[paperwidth=210mm,paperheight=297mm,margin=0pt]{geometry}
+\usepackage{fontspec}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+
+\definecolor{marinho}{RGB}{11,68,75}
+\definecolor{creme}{RGB}{232,216,193}
+
+\newcommand{\montserrat}{/usr/local/texlive/2024/texmf-dist/fonts/opentype/public/montserrat/}
+\newfontfamily\leve[Path=\montserrat]{Montserrat-Light.otf}
+\newfontfamily\medio[Path=\montserrat]{Montserrat-Medium.otf}
+\newfontfamily\rastreado[Path=\montserrat,LetterSpace=18.0]{Montserrat-Light.otf}
+
+% Caixa alta espacada. O LetterSpace tambem espaca depois da ultima letra,
+% o que joga a linha para a direita; o kern negativo devolve a centralizacao.
+\newcommand{\versal}[1]{{\rastreado #1\hspace*{-0.18em}}}
+
+% Logotipo "Guia Leilao" recortado do design (pagina de 1500x1500 pt).
+% trim = {esquerda}{baixo}{direita}{topo}
+\newcommand{\logotipo}[1]{%
+  \includegraphics[trim=285pt 690pt 288pt 679pt,clip,width=#1]{logotipo.pdf}%
+}
+
+% Fundo sangrado: transborda a pagina para nao deixar fresta branca na borda
+\newcommand{\fundo}{%
+  \fill[marinho]
+    ($(current page.south west)+(-5mm,-5mm)$)
+    rectangle
+    ($(current page.north east)+(5mm,5mm)$);%
+}
+
+% \marca{distancia do topo}{largura}
+\newcommand{\marca}[2]{%
+  \node[anchor=north] at ($(current page.north)+(0,-#1)$) {\logotipo{#2}};%
+}
+
+% \filete{distancia do topo} — filete curto e discreto
+\newcommand{\filete}[2][16mm]{%
+  \draw[creme!55!marinho,line width=0.5pt]
+    ($(current page.north)+(-#1/2,-#2)$) -- ($(current page.north)+(#1/2,-#2)$);%
+}

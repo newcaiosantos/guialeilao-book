@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}
+\input{brand}
+
+\hypersetup{
+  pdftitle={Guia Leilao — guialeilao.com.br},
+  pdfauthor={Caio Santos}
+}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay]
+  \fundo
+
+  \marca{96mm}{58mm}
+
+  \filete{128mm}
+
+  % chamada para o site
+  \node[anchor=north,text=creme!80!marinho,align=center,
+        font=\fontsize{9}{9}\selectfont]
+    at ($(current page.north)+(0,-142mm)$)
+    {\versal{CONTINUE APRENDENDO EM}};
+
+  \node[anchor=north,align=center] at ($(current page.north)+(0,-153mm)$)
+    {\href{https://guialeilao.com.br}%
+      {\color{creme}\medio\fontsize{23}{23}\selectfont guialeilao.com.br}};
+
+  \node[anchor=north,text=creme!88!marinho,align=center,
+        font=\leve\fontsize{11}{19}\selectfont]
+    at ($(current page.north)+(0,-173mm)$)
+    {Conteúdos, ferramentas e novidades\\
+     sobre leilão de imóveis.};
+
+  % rodape
+  \node[anchor=south,text=creme!60!marinho,align=center,
+        font=\leve\fontsize{8.5}{8.5}\selectfont]
+    at ($(current page.south)+(0,30mm)$)
+    {Todos os direitos reservados.};
+\end{tikzpicture}
+\end{document}

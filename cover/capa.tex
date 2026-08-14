@@ -1,0 +1,38 @@
+\documentclass[12pt]{article}
+\input{brand}
+
+\hypersetup{
+  pdftitle={Guia Definitivo para Leilao de Imoveis},
+  pdfauthor={Caio Santos},
+  pdfsubject={Guia Leilao — guialeilao.com.br}
+}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay]
+  \fundo
+
+  \marca{48mm}{44mm}
+
+  % titulo
+  \node[anchor=north,text=creme,align=center,
+        font=\leve\fontsize{25}{25}\selectfont]
+    at ($(current page.north)+(0,-116mm)$)
+    {Guia Definitivo para\\[9mm]
+     {\medio\fontsize{35}{35}\selectfont Leilão de Imóveis}};
+
+  \filete{166mm}
+
+  % promessa
+  \node[anchor=north,text=creme!88!marinho,align=center,
+        font=\leve\fontsize{11.5}{19}\selectfont]
+    at ($(current page.north)+(0,-178mm)$)
+    {Como arrematar imóveis com segurança,\\
+     mesmo sem experiência};
+
+  % autor
+  \node[anchor=south,text=creme!75!marinho,align=center,
+        font=\fontsize{9}{9}\selectfont]
+    at ($(current page.south)+(0,32mm)$)
+    {\versal{CAIO SANTOS}};
+\end{tikzpicture}
+\end{document}
