@@ -19,8 +19,9 @@ sozinho quando voce mexeu so numa parte:
      (guia-leilao.pdf). Rode quando mexer no visual.
 
   2. ./compile-pdf.sh    ->  compiled.pdf
-     Junta todos os .md dos capitulos e compila o miolo.
-     Rode quando mexer no texto do livro.
+     Junta todos os .md dos capitulos e compila o miolo, usando o
+     template-hotmart.latex (o design) e o filter.lua (os titulos de
+     capitulo). Rode quando mexer no texto do livro ou no design do miolo.
 
   3. pdftk capa.pdf compiled.pdf last-page.pdf cat output final.pdf
      Cola as tres partes. E so isso mesmo.
@@ -53,11 +54,40 @@ Garet. Se um dia trocar o design, e so substituir o guia-leilao.pdf — mas
 confira o recorte (o trim= em brand.tex) porque ele depende da posicao do
 logotipo dentro daquele arquivo.
 
+
+MEXENDO NO DESIGN DO MIOLO
+
+O desenho do livro inteiro esta em template-hotmart.latex, comentado secao
+por secao. O que voce provavelmente vai querer ajustar:
+
+  fontes          o bloco "fontes" no topo: XCharter no texto corrido,
+                  Montserrat nos titulos. Ambas vem do TeX Live, chamadas
+                  pelo nome do arquivo — nao dependem do caminho da versao.
+  cores           o bloco "cores": marinho e o verde-petroleo da capa,
+                  tinta e o preto do texto, grafite e o cinza secundario.
+  largura         o \geometry: a coluna tem 134mm, cerca de 68 caracteres
+                  por linha. Mexer nisso muda o numero de paginas.
+  corpo do texto  \documentclass[12pt] e o \linespread{1.16}.
+  abertura        o \titleformat{\chapter} e o \titlespacing logo abaixo.
+  sumario         os dois \titlecontents e o \contentsmargin.
+  folha de rosto  a macro \folhaderosto.
+
+O filter.lua cuida de uma coisa so: todo titulo de capitulo no markdown
+segue o padrao "Titulo: Subtitulo", entao ele quebra nos dois-pontos e
+manda as duas partes pro template. O titulo curto vira o destaque da
+abertura, a entrada do sumario e o cabecalho corrente das paginas; o
+subtitulo aparece embaixo do filete na abertura. Se um capitulo novo nao
+tiver dois-pontos, nao quebra nada — ele so fica sem subtitulo.
+
+
 Identidade visual:
-  fundo   #0B444B
-  creme   #E8D8C1
-  marca   Garet (vem do proprio design)
-  textos  Montserrat
+  fundo    #0B444B  (capa, ultima pagina, titulos do miolo)
+  creme    #E8D8C1  (texto sobre o fundo escuro)
+  tinta    #1A2123  (texto corrido)
+  grafite  #5C696C  (textos secundarios)
+  marca    Garet (vem do proprio design)
+  titulos  Montserrat
+  texto    XCharter
 
 
 OUTROS FORMATOS
@@ -65,7 +95,9 @@ OUTROS FORMATOS
   ./compile-html.sh   ->  compiled.html
   ./compile-docx.sh   ->  compiled.docx
 
-Esses dois geram so o miolo, sem capa.
+Esses dois geram so o miolo, sem capa e sem o design — eles nao passam pelo
+template-hotmart.latex nem pelo filter.lua. Servem pra revisar texto, nao
+pra vender.
 
 
 O QUE PRECISA TER INSTALADO

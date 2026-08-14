@@ -1,76 +1,241 @@
-\documentclass[14pt,oneside]{book} % Book document class with 14pt font size and one-sided layout
-\usepackage[utf8]{inputenc} % Ensures UTF-8 encoding for the document
-\usepackage{graphicx} % For handling images and graphics
-\usepackage{hyperref} % For hyperlinks within the document
-\usepackage{microtype} % For better typography
-\usepackage{geometry} % For custom page margins and layout adjustments
-\usepackage{fancyhdr} % For customizing headers and footers
-\usepackage{titlesec} % For customizing title formats
-\usepackage[brazil]{babel} % Language set to Brazilian Portuguese
-\usepackage{enumitem} % For flexible list customization
-\usepackage{amsmath, amsfonts, mathrsfs} % Mathematical symbols and fonts
-\usepackage{tikz} % Graphics and illustrations
-\usepackage{fontspec} % Required for custom fonts (use XeLaTeX or LuaLaTeX)
-\usepackage{setspace}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  Guia Leilao — miolo do livro
+%
+%  Mesma identidade da capa: Montserrat nos titulos, marinho #0B444B nos
+%  elementos de estrutura, creme #E8D8C1 nos destaques. O texto corrido usa
+%  XCharter, uma serifada de olho grande que aguenta leitura longa e imprime
+%  bem — o Montserrat sozinho cansaria em 90 paginas.
+%
+%  Compilar com xelatex (./compile-pdf.sh). As fontes vem do TeX Live, por
+%  nome de arquivo, entao nao dependem do caminho da versao instalada.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[12pt,oneside]{book}
 
-\setstretch{1.5} % Define o espaçamento entre linhas (1.5 é o espaçamento intermediário)
+\usepackage{fontspec}
+\usepackage[brazil]{babel}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{titletoc}
+\usepackage{fancyhdr}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
 
-% Configurar a fonte principal para 14pt
-\usepackage{extsizes} % Extende opções de tamanho de fonte
-\renewcommand{\normalsize}{\fontsize{14}{16}\selectfont} % Define 14pt e ajuste de altura de linha
-\renewcommand{\large}{\fontsize{16}{18}\selectfont} % Ajuste para \large
-\renewcommand{\huge}{\fontsize{18}{20}\selectfont} % Ajuste para \huge
+% ---------------------------------------------------------------- cores ---
+\definecolor{marinho}{RGB}{11,68,75}    % o verde-petroleo da capa
+\definecolor{creme}{RGB}{232,216,193}
+\definecolor{tinta}{RGB}{26,33,35}      % preto com um toque de verde
+\definecolor{grafite}{RGB}{92,105,108}  % textos secundarios
 
-% Corrige erro \tightlist gerado pelo Pandoc
+% --------------------------------------------------------------- fontes ---
+\setmainfont{XCharter}[
+  Extension      = .otf,
+  UprightFont    = *-Roman,
+  ItalicFont     = *-Italic,
+  BoldFont       = *-Bold,
+  BoldItalicFont = *-BoldItalic,
+  Ligatures      = TeX]
+
+\newfontfamily\montLeve{Montserrat}[Extension=.otf, UprightFont=*-Light,
+  BoldFont=*-Medium, Ligatures=TeX]
+\newfontfamily\montMedio{Montserrat}[Extension=.otf, UprightFont=*-Medium,
+  BoldFont=*-SemiBold, Ligatures=TeX]
+% caixa alta espacada — o mesmo recurso usado na capa
+\newfontfamily\montVersal{Montserrat}[Extension=.otf, UprightFont=*-Medium,
+  LetterSpace=14.0]
+\newfontfamily\montVersalLeve{Montserrat}[Extension=.otf, UprightFont=*-Light,
+  LetterSpace=14.0]
+
+% o LetterSpace tambem espaca depois da ultima letra; o kern devolve o prumo
+\newcommand{\versal}[1]{{\montVersal #1\hspace*{-0.14em}}}
+\newcommand{\versalleve}[1]{{\montVersalLeve #1\hspace*{-0.14em}}}
+
+% --------------------------------------------------------------- pagina ---
+% Coluna de ~134mm: cerca de 68 caracteres por linha, a faixa confortavel
+% de leitura. Margem de baixo maior que a de cima, como manda o oficio.
+\geometry{a4paper, textwidth=134mm, textheight=225mm,
+          top=34mm, hcentering, headsep=9mm, footskip=15mm}
+
+\linespread{1.16}
+\frenchspacing              % em portugues nao se abre espaco extra apos o ponto
+\setlength{\parindent}{1.3em}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}  % evita linhas estouradas na justificacao
+\raggedbottom
+\widowpenalty=10000                 % nunca deixa linha solta no fim/inicio
+\clubpenalty=10000
+\AtBeginDocument{\color{tinta}}
+
+% ----------------------------------------------------- cabecalho/rodape ---
+% Os dois estilos sao definidos com \fancypagestyle (e nao no nivel de topo)
+% porque cada invocacao refaz os proprios registradores. Se o "plain" fosse
+% definido solto, o \fancyhf{} dele zeraria tambem o cabecalho do "miolo" e o
+% livro inteiro sairia sem titulo corrente.
+\fancypagestyle{miolo}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \fancyhead[L]{\versalleve{\fontsize{7.5}{9}\selectfont\color{grafite}%
+    \MakeUppercase{\leftmark}}}%
+  \fancyhead[R]{\montMedio\fontsize{9.5}{11}\selectfont\color{marinho}\thepage}}
+
+% aberturas de capitulo, folha de rosto e sumario: so o folio, embaixo
+\fancypagestyle{plain}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\montMedio\fontsize{9.5}{11}\selectfont\color{marinho}\thepage}}
+
+\pagestyle{miolo}
+
+% o titulo do capitulo e comprido demais para o cabecalho; \capitulo abaixo
+% guarda so a parte antes dos dois-pontos
+\renewcommand{\chaptermark}[1]{\markboth{#1}{}}
+
+% -------------------------------------------------------------- titulos ---
+% Abertura de capitulo: "CAPITULO 01" espacado, o titulo curto em corpo
+% grande e, abaixo do filete, o subtitulo que vinha depois dos dois-pontos.
+\newcommand{\subcap}{}
+\newcommand{\numcap}{\ifnum\value{chapter}<10 0\fi\thechapter}
+
+% o filete e o subtitulo moram numa macro porque o argumento [after] do
+% titlesec nao aceita \par solto
+\newcommand{\aberturadecapitulo}{%
+  \vspace{5mm}%
+  {\color{marinho!30!white}\rule{26mm}{0.6pt}}%
+  \ifx\subcap\empty\else
+    \par\vspace{5mm}%
+    {\montLeve\fontsize{13}{18}\selectfont\color{grafite}\raggedright\subcap\par}%
+  \fi}
+
+\titleformat{\chapter}[display]
+  {\normalfont\raggedright}
+  {\versal{\fontsize{8.5}{8.5}\selectfont\color{marinho!65!white}%
+    \MakeUppercase{\chaptername}~\numcap}}
+  {7mm}
+  {\montLeve\fontsize{26}{31}\selectfont\color{marinho}\raggedright}
+  [\aberturadecapitulo]
+\titlespacing*{\chapter}{0pt}{26mm}{15mm}
+
+\titleformat{\section}[block]
+  {\montMedio\fontsize{15}{19}\selectfont\color{marinho}\raggedright}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9.5mm}{3mm}
+
+\titleformat{\subsection}[block]
+  {\montMedio\fontsize{12}{16}\selectfont\color{marinho!85!black}\raggedright}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{7mm}{2.2mm}
+
+\titleformat{\subsubsection}[block]
+  {\montMedio\fontsize{10.5}{14}\selectfont\color{grafite}\raggedright}{}{0pt}{}
+\titlespacing*{\subsubsection}{0pt}{5.5mm}{1.8mm}
+
+% \capitulo{titulo curto}{subtitulo} — quem monta a chamada e o filter.lua,
+% que quebra o titulo do markdown nos dois-pontos.
+\newcommand{\capitulo}[2]{%
+  \clearpage
+  \renewcommand{\subcap}{#2}%
+  \chapter{#1}%
+  \renewcommand{\subcap}{}%
+}
+
+% -------------------------------------------------------------- sumario ---
+% reserva a faixa da direita para os numeros de pagina, senao um titulo longo
+% empurra o numero para a linha seguinte
+\contentsmargin{7mm}
+
+% \contentspage (e nao \thecontentspage) desenha o numero dentro da faixa
+% reservada acima — e o que impede um titulo longo de empurrar o numero
+% para a linha de baixo
+\titlecontents{chapter}[11mm]
+  {\addvspace{6mm}\montMedio\fontsize{11.5}{15}\selectfont\color{marinho}}
+  {\makebox[11mm][l]{\thecontentslabel}}
+  {\hspace*{-11mm}}
+  {\hfill\contentspage}
+
+\titlecontents{section}[11mm]
+  {\addvspace{1.4mm}\montLeve\fontsize{9.5}{14}\selectfont\color{grafite}}
+  {}{}
+  {\hspace{2mm}\titlerule*[4pt]{\color{marinho!22!white}.}\hspace{1.5mm}\contentspage}
+
+\setcounter{secnumdepth}{0}  % capitulos numerados, secoes nao
+\setcounter{tocdepth}{1}     % no sumario, capitulos e secoes
+
+\makeatletter
+% \@starttoc no lugar de \tableofcontents: assim o titulo "Sumario" e nosso,
+% sem herdar o desenho de abertura de capitulo
+\newcommand{\sumario}{%
+  \clearpage
+  \pagestyle{plain}%   vale para todas as paginas do sumario, nao so a primeira
+  \begingroup
+  \setlength{\parindent}{0pt}%  senao o filete comeca recuado e estoura a margem
+  \vspace*{12mm}
+  {\montLeve\fontsize{30}{34}\selectfont\color{marinho}\contentsname\par}
+  \vspace{4mm}
+  {\color{marinho!25!white}\rule{\textwidth}{0.6pt}}\par
+  \vspace{9mm}
+  \parskip=0pt
+  \@starttoc{toc}%
+  \endgroup}
+\makeatother
+
+% -------------------------------------------------------- folha de rosto ---
+\newcommand{\folhaderosto}{%
+  \thispagestyle{empty}%
+  \begingroup
+  \setlength{\parindent}{0pt}\raggedright
+  \vspace*{44mm}
+  {\versal{\fontsize{9}{9}\selectfont\color{marinho!65!white}GUIA LEILÃO}\par}
+  \vspace{18mm}
+  {\montLeve\fontsize{29}{36}\selectfont\color{marinho}$title$\par}
+  \vspace{7mm}
+  {\color{marinho!30!white}\rule{26mm}{0.6pt}}\par
+  \vspace{7mm}
+  {\montLeve\fontsize{12}{17}\selectfont\color{grafite}%
+   Como arrematar imóveis com segurança, mesmo sem experiência\par}
+  \vfill
+  {\montLeve\fontsize{11}{15}\selectfont\color{tinta}%
+   $for(author)$$author$$sep$, $endfor$\par}
+  \vspace{2.5mm}
+  {\montLeve\fontsize{10}{14}\selectfont\color{marinho}%
+   \href{https://guialeilao.com.br}{guialeilao.com.br}\par}
+  \vspace{6mm}
+  \endgroup
+  \clearpage}
+
+% --------------------------------------------------------------- listas ---
+\setlist[itemize,1]{leftmargin=6.5mm, itemsep=3pt, topsep=5pt, parsep=0pt,
+  label={\color{marinho}\rule[0.32ex]{3pt}{3pt}}}
+\setlist[itemize,2]{leftmargin=6mm, itemsep=2pt, topsep=3pt, parsep=0pt,
+  label={\color{marinho!60!white}\rule[0.4ex]{4pt}{0.7pt}}}
+\setlist[enumerate,1]{leftmargin=7.5mm, itemsep=3pt, topsep=5pt, parsep=0pt,
+  label={\color{marinho}\montMedio\fontsize{10.5}{10.5}\selectfont\arabic*.}}
+
+% corrige o \tightlist que o pandoc emite
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\setlength{\parsep}{0pt}}
 
-% Set Roboto as the main font
-\setmainfont{Roboto} % Usa a fonte Roboto no sistema
-
-% Custom page layout
-\geometry{a4paper, top=1.0in, bottom=1.0in, left=1.0in, right=1.0in, includeheadfoot}
-
-% Chapter and Section Formatting
-\titleformat{\chapter}[display]
-    {\normalfont\huge\bfseries}{\chaptername\ \thechapter}{20pt}{\Huge}
-\titleformat{\section}[block]{\normalfont\Large\bfseries}{}{0em}{}
-
-% Paragraph customization
-\setlength{\parskip}{1em}  % Space between paragraphs
-\setlength{\parindent}{32pt}  % Paragraph indentation
-
-% Custom header and footer
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\leftmark}
-\fancyhead[R]{\thepage}
-\fancyfoot[C]{\thepage}
-
-% Hyperlink configuration
+% ------------------------------------------------------------- metadados ---
 \hypersetup{
-    colorlinks=true,
-    linkcolor=blue,
-    citecolor=blue,
-    urlcolor=blue,
-    pdfborder={0 0 0}
-}
+  pdftitle={$title$},
+  pdfauthor={$for(author)$$author$$sep$, $endfor$},
+  pdfsubject={Guia Leilão — guialeilao.com.br},
+  pdfcreator={xelatex},
+  bookmarksnumbered=true,
+  bookmarksopen=true,
+  bookmarksopenlevel=0}
 
-% Metadata
-\title{Segredos dos Leilões de Imóveis}
-\author{Leilão de Milhões}
-\date{}
-\setcounter{secnumdepth}{0} % Define até qual nível as seções serão numeradas
-\setcounter{tocdepth}{1}    % Define até qual nível as seções estarão no sumário
+\urlstyle{same}
+\let\oldhref\href
+\renewcommand{\href}[2]{\oldhref{#1}{\textcolor{marinho}{#2}}}
 
 \begin{document}
 
-% Table of Contents
-\newpage
-\tableofcontents
-\newpage
+\frontmatter
+\folhaderosto
+\sumario
 
-% Main content placeholder
+\mainmatter
+\pagestyle{miolo}   % volta o cabecalho com titulo corrente e folio
 $body$
 
 \end{document}
