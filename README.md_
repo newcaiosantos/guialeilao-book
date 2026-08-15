@@ -1,4 +1,4 @@
-GUIA LEILAO — como gerar o PDF de venda
+GUIA LEILAO: como gerar o PDF de venda
 
 
 O CAMINHO CURTO
@@ -30,7 +30,7 @@ sozinho quando voce mexeu so numa parte:
 MEXENDO NO TEXTO DO LIVRO
 
 Os capitulos sao os .md dentro das pastas chap-*. O compile-pdf.sh pega
-TODOS os .md do repositorio e ordena por nome de arquivo — por isso as
+TODOS os .md do repositorio e ordena por nome de arquivo, por isso as
 pastas sao chap-a, chap-b, chap-c... a ordem alfabetica e a ordem do livro.
 
 Cuidado: qualquer .md novo que voce criar aqui entra no livro. Por isso
@@ -50,7 +50,7 @@ Depois de editar, rode ./build-cover.sh (ou ./build.sh) e abra o resultado.
 O logotipo nao e redesenhado: o build-cover.sh extrai o "Guia Leilao" de
 dentro do guia-leilao.pdf, jogando fora o fundo e mantendo so o texto em
 vetor. Ou seja, a marca no PDF e exatamente a do design original, na fonte
-Garet. Se um dia trocar o design, e so substituir o guia-leilao.pdf — mas
+Garet. Se um dia trocar o design, e so substituir o guia-leilao.pdf, mas
 confira o recorte (o trim= em brand.tex) porque ele depende da posicao do
 logotipo dentro daquele arquivo.
 
@@ -62,7 +62,7 @@ por secao. O que voce provavelmente vai querer ajustar:
 
   fontes          o bloco "fontes" no topo: XCharter no texto corrido,
                   Montserrat nos titulos. Ambas vem do TeX Live, chamadas
-                  pelo nome do arquivo — nao dependem do caminho da versao.
+                  pelo nome do arquivo, entao nao dependem do caminho da versao.
   cores           o bloco "cores": marinho e o verde-petroleo da capa,
                   tinta e o preto do texto, grafite e o cinza secundario.
   largura         o \geometry: a coluna tem 134mm, cerca de 68 caracteres
@@ -77,7 +77,7 @@ segue o padrao "Titulo: Subtitulo", entao ele quebra nos dois-pontos e
 manda as duas partes pro template. O titulo curto vira o destaque da
 abertura, a entrada do sumario e o cabecalho corrente das paginas; o
 subtitulo aparece embaixo do filete na abertura. Se um capitulo novo nao
-tiver dois-pontos, nao quebra nada — ele so fica sem subtitulo.
+tiver dois-pontos, nao quebra nada, ele so fica sem subtitulo.
 
 
 Identidade visual:
@@ -95,7 +95,7 @@ OUTROS FORMATOS
   ./compile-html.sh   ->  compiled.html
   ./compile-docx.sh   ->  compiled.docx
 
-Esses dois geram so o miolo, sem capa e sem o design — eles nao passam pelo
+Esses dois geram so o miolo, sem capa e sem o design, porque eles nao passam pelo
 template-hotmart.latex nem pelo filter.lua. Servem pra revisar texto, nao
 pra vender.
 

@@ -1,10 +1,10 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%  Guia Leilao — miolo do livro
+%  Guia Leilao, miolo do livro
 %
 %  Mesma identidade da capa: Montserrat nos titulos, marinho #0B444B nos
 %  elementos de estrutura, creme #E8D8C1 nos destaques. O texto corrido usa
 %  XCharter, uma serifada de olho grande que aguenta leitura longa e imprime
-%  bem — o Montserrat sozinho cansaria em 90 paginas.
+%  bem. O Montserrat sozinho cansaria em 90 paginas.
 %
 %  Compilar com xelatex (./compile-pdf.sh). As fontes vem do TeX Live, por
 %  nome de arquivo, entao nao dependem do caminho da versao instalada.
@@ -42,7 +42,7 @@
   BoldFont=*-Medium, Ligatures=TeX]
 \newfontfamily\montMedio{Montserrat}[Extension=.otf, UprightFont=*-Medium,
   BoldFont=*-SemiBold, Ligatures=TeX]
-% caixa alta espacada — o mesmo recurso usado na capa
+% caixa alta espacada, o mesmo recurso usado na capa
 \newfontfamily\montVersal{Montserrat}[Extension=.otf, UprightFont=*-Medium,
   LetterSpace=14.0]
 \newfontfamily\montVersalLeve{Montserrat}[Extension=.otf, UprightFont=*-Light,
@@ -129,7 +129,7 @@
   {\montMedio\fontsize{10.5}{14}\selectfont\color{grafite}\raggedright}{}{0pt}{}
 \titlespacing*{\subsubsection}{0pt}{5.5mm}{1.8mm}
 
-% \capitulo{titulo curto}{subtitulo} — quem monta a chamada e o filter.lua,
+% \capitulo{titulo curto}{subtitulo}: quem monta a chamada e o filter.lua,
 % que quebra o titulo do markdown nos dois-pontos.
 \newcommand{\capitulo}[2]{%
   \clearpage
@@ -144,7 +144,7 @@
 \contentsmargin{7mm}
 
 % \contentspage (e nao \thecontentspage) desenha o numero dentro da faixa
-% reservada acima — e o que impede um titulo longo de empurrar o numero
+% reservada acima. E o que impede um titulo longo de empurrar o numero
 % para a linha de baixo
 \titlecontents{chapter}[11mm]
   {\addvspace{6mm}\montMedio\fontsize{11.5}{15}\selectfont\color{marinho}}
@@ -191,7 +191,7 @@
   {\color{marinho!30!white}\rule{26mm}{0.6pt}}\par
   \vspace{7mm}
   {\montLeve\fontsize{12}{17}\selectfont\color{grafite}%
-   Como arrematar imóveis com segurança, mesmo sem experiência\par}
+   Tudo que você precisa saber antes de dar o primeiro lance\par}
   \vfill
   {\montLeve\fontsize{11}{15}\selectfont\color{tinta}%
    $for(author)$$author$$sep$, $endfor$\par}
@@ -218,7 +218,7 @@
 \hypersetup{
   pdftitle={$title$},
   pdfauthor={$for(author)$$author$$sep$, $endfor$},
-  pdfsubject={Guia Leilão — guialeilao.com.br},
+  pdfsubject={Guia Leilão | guialeilao.com.br},
   pdfcreator={xelatex},
   bookmarksnumbered=true,
   bookmarksopen=true,

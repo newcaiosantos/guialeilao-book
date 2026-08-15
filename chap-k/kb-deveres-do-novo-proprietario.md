@@ -58,7 +58,7 @@ Da mesma forma, os serviços de energia elétrica e gás devem ser transferidos 
 
 ## Transferência de Titularidade: Como Fazer?
 
-A transferência de titularidade é um processo simples, mas que deve ser feito com atenção. Para cada serviço — água, luz, gás e até mesmo o telefone, se houver — poderá ser necessário apresentar documentos específicos, como a escritura do imóvel ou o contrato de compra e venda, além de documentos pessoais (RG, CPF).
+A transferência de titularidade é um processo simples, mas que deve ser feito com atenção. Para cada serviço (água, luz, gás e até mesmo o telefone, se houver) poderá ser necessário apresentar documentos específicos, como a escritura do imóvel ou o contrato de compra e venda, além de documentos pessoais (RG, CPF).
 
 
 

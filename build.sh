@@ -25,5 +25,13 @@ echo "2/3  miolo..."
 echo "3/3  juntando tudo..."
 pdftk capa.pdf compiled.pdf last-page.pdf cat output final.pdf
 
+# O "pdftk cat" descarta o Info do PDF, e o final.pdf sairia sem titulo nem
+# autor, que e o que aparece na aba do leitor de PDF. Devolvemos os
+# metadados copiando os do miolo, que ja vem do compile-pdf.sh.
+pdftk compiled.pdf dump_data_utf8 | grep '^Info' > .info.txt
+pdftk final.pdf update_info_utf8 .info.txt output .final-info.pdf
+mv .final-info.pdf final.pdf
+rm -f .info.txt
+
 echo
 echo "pronto: final.pdf ($(pdftk final.pdf dump_data | grep NumberOfPages | cut -d' ' -f2) paginas)"

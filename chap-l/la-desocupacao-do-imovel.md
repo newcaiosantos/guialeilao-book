@@ -78,4 +78,4 @@ A **prevenção** é sempre o melhor remédio, e no universo dos leilões, isso 
 
 
 
-A desocupação do imóvel é uma etapa que exige paciência, estratégia e respeito pela legislação. Ao entender os diferentes processos, os direitos e os deveres envolvidos, você poderá navegar por esse momento crítico com mais confiança e segurança. **Lembre-se de que a desocupação não é apenas uma questão legal, mas também uma questão humana** — sempre busque soluções pacíficas e dentro da lei, e só recorra à via judicial quando necessário.
+A desocupação do imóvel é uma etapa que exige paciência, estratégia e respeito pela legislação. Ao entender os diferentes processos, os direitos e os deveres envolvidos, você poderá navegar por esse momento crítico com mais confiança e segurança. **Lembre-se de que a desocupação não é apenas uma questão legal, mas também uma questão humana.** Sempre busque soluções pacíficas e dentro da lei, e só recorra à via judicial quando necessário.
